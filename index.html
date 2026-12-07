@@ -30,8 +30,10 @@ img{max-width:100%;display:block}
 .bar .mn:hover{color:var(--fd)}
 .sp{flex:1}
 .lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
-.lang button{border:0;background:none;padding:4px 14px;font-size:14px;font-weight:700;min-height:30px}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--w)}
+.lang button{border:0;background:none;padding:6px 18px;font-size:15px;font-weight:800;min-height:34px;cursor:pointer;letter-spacing:.03em}
+.lang{box-shadow:3px 3px 0 var(--ink);background:var(--w)}
+.lang button:hover{background:var(--y)}
+.lang button[aria-pressed=true]{background:var(--f);color:var(--w)}
 .desk{position:fixed;inset:0;overflow:hidden}
 .wn{position:absolute;left:3vw;top:max(58px,8vh);font-family:Anton,sans-serif;font-size:clamp(110px,21.5vw,340px);line-height:.88;color:var(--f);letter-spacing:-.01em;user-select:none;pointer-events:none}
 .wd{position:absolute;left:52vw;top:calc(max(58px,8vh) + clamp(95px,17vw,270px));font:italic clamp(70px,10vw,160px)/1 'Instrument Serif',serif;user-select:none;pointer-events:none}
@@ -205,6 +207,12 @@ p{margin:0 0 10px}
 @keyframes chispa{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 @media (max-width:760px){
 body{overflow:auto}
+#notif{display:none!important}
+.icons{gap:26px 8px!important;margin-top:8px}
+.icons .ico{width:66px;height:66px;border-radius:18px}
+.icons .ic{font-size:12.5px;gap:8px}
+.bar .lang button{padding:7px 20px;font-size:16px}
+.bar{justify-content:space-between}
 .pc{position:relative;right:auto!important;bottom:auto!important;top:auto!important;display:block;margin:18px 0 0 auto;width:176px}
 .svc{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
 .svl{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px}
@@ -251,7 +259,6 @@ body{overflow:auto}
 <div class="lang" role="group" aria-label="Idioma / Language">
 <button id="l-es" aria-pressed="true">ES</button><button id="l-en" aria-pressed="false">EN</button>
 </div>
-<span id="clock"></span>
 </header>
 
 <main class="desk" id="desk">
@@ -264,7 +271,7 @@ body{overflow:auto}
 <button class="ic" data-open="photos"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg></span><span class="es">Fotos de Marcas</span><span class="en">Brand Work</span></button>
 <button class="ic" data-open="services"><span class="ico c-f"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg></span><span class="es">Servicios</span><span class="en">Services</span></button>
 <button class="ic" data-open="stats"><span class="ico c-k"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>TikTok Stats</button>
-<button class="ic" data-open="rates"><span class="ico c-y"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><span class="es">Tarifas.txt</span><span class="en">Rates.txt</span></button>
+<button class="ic" data-open="rates"><span class="ico c-y"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><span class="es">Tarifas</span><span class="en">Rates</span></button>
 <button class="ic" data-open="booth"><span class="ico c-l"><svg class="fl" viewBox="0 0 24 24"><ellipse cx="5.2" cy="10.6" rx="2.1" ry="2.7" transform="rotate(-22 5.2 10.6)"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9" transform="rotate(-8 9.2 5.6)"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9" transform="rotate(8 14.8 5.6)"/><ellipse cx="18.8" cy="10.6" rx="2.1" ry="2.7" transform="rotate(22 18.8 10.6)"/><path d="M12 11.2c-3 0-6.3 4-6.3 6.7 0 2 1.5 3 3.1 3 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3.1-1 3.1-3 0-2.7-3.3-6.7-6.3-6.7z"/></svg></span><span class="es">Mascotas</span><span class="en">Pets</span></button>
 <button class="ic" data-open="contact"><span class="ico c-w"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><span class="es">Contacto</span><span class="en">Contact</span></button>
 </nav>
@@ -326,7 +333,7 @@ body{overflow:auto}
 </section>
 
 <section class="win" id="w-rates" aria-label="Tarifas">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Tarifas.txt</span><span class="en">Rates.txt</span></h2></div>
+<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Tarifas</span><span class="en">Rates</span></h2></div>
 <div class="bd">
 <h3><span class="es">VIDEOS UGC</span><span class="en">UGC VIDEOS</span></h3>
 <div class="ser"><span class="es">desde</span><span class="en">from</span></div>
@@ -462,7 +469,7 @@ let lang='es',cat='all',z=10,list=[],cur=0;
 const mobile=()=>matchMedia('(max-width:760px)').matches;
 function setLang(l){lang=l;R.dataset.lang=l;R.lang=l;q('#l-es').setAttribute('aria-pressed',l==='es');q('#l-en').setAttribute('aria-pressed',l==='en');qa('.wa').forEach(a=>a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(WA[l]));const pw=q('#petwa');if(pw)pw.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(l==='es'?'Hola Lore, te mando la foto de mi mascota para tu carrusel. Se llama: ':'Hi Lore! Here is a photo of my pet for your carousel. Its name is: ');try{localStorage.setItem('ld-lang',l)}catch(e){}renderTabs();renderGrid();if(typeof renderSvc==='function')renderSvc();tick()}
 q('#l-es').onclick=()=>setLang('es');q('#l-en').onclick=()=>setLang('en');
-function tick(){const d=new Date();q('#clock').textContent=d.toLocaleDateString(lang==='es'?'es-CO':'en-US',{weekday:'short',day:'numeric',month:'short'})+'  '+d.toLocaleTimeString(lang==='es'?'es-CO':'en-US',{hour:'numeric',minute:'2-digit'})}
+function tick(){return;const d=new Date();q('#clock').textContent=d.toLocaleDateString(lang==='es'?'es-CO':'en-US',{weekday:'short',day:'numeric',month:'short'})+'  '+d.toLocaleTimeString(lang==='es'?'es-CO':'en-US',{hour:'numeric',minute:'2-digit'})}
 setInterval(tick,30000);
 const cl=c=>c==='Ideas propias'&&lang==='en'?'Personal project':c;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
