@@ -40,7 +40,7 @@ img{max-width:100%;display:block}
 .stk{position:absolute;left:62vw;bottom:150px;transform:rotate(-7deg);background:var(--l);padding:8px 20px;border-radius:14px;font:clamp(24px,2.4vw,34px)/1.1 'Gochi Hand',cursive;box-shadow:0 6px 16px rgba(0,0,0,.12);user-select:none}
 .icons{position:absolute;right:14px;top:196px;display:grid;grid-template-columns:96px;gap:4px;z-index:5}
 @media (min-width:761px){.icons .ico{width:50px;height:50px}.icons .ic{font-size:11.5px;padding:2px 4px;gap:4px}.icons{gap:2px}}
-@media (min-width:761px) and (max-height:820px){.icons{grid-template-columns:repeat(2,84px)}}
+@media (min-width:761px) and (max-height:980px){.icons{grid-template-columns:repeat(2,84px)}}
 .ic{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:6px;border-radius:12px;font-size:12px;font-weight:600;text-align:center;line-height:1.2}
 .ic:hover{background:rgba(255,255,255,.45)}
 .ico{width:58px;height:58px;border-radius:15px;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.14)}
@@ -115,6 +115,7 @@ p{margin:0 0 10px}
 .hv{position:fixed;inset:0;z-index:1000;background:rgba(20,20,20,.86);display:none;align-items:center;justify-content:center;padding:20px;flex-direction:column;gap:14px}
 .hv.open{display:flex}
 .hv video{width:min(92vw,1100px);max-height:80vh;aspect-ratio:16/9;border-radius:16px;background:#000}
+.soon{position:absolute;top:-7px;right:-12px;background:var(--f);color:#fff;font:700 10px/1 Inter,sans-serif;padding:4px 6px;border-radius:999px;border:2px solid var(--y);transform:rotate(8deg)}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .tab{border:0;background:#f1f1f1;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;min-height:36px}
 .tab[aria-pressed=true]{background:var(--f);color:var(--w)}
@@ -252,7 +253,8 @@ body{overflow:auto}
 <header class="bar">
 <b>Lorelay</b>
 <button class="mn" data-open="about"><span class="es">Sobre mí</span><span class="en">About</span></button>
-<button class="mn" data-open="photos"><span class="es">Fotos de Marcas</span><span class="en">Brand Work</span></button>
+<button class="mn" data-open="photos"><span class="es">Videos</span><span class="en">Videos</span></button>
+<button class="mn" data-open="fotos"><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></button>
 <button class="mn" data-open="services"><span class="es">Servicios</span><span class="en">Services</span></button>
 <button class="mn" data-open="rates"><span class="es">Tarifas</span><span class="en">Rates</span></button>
 <button class="mn" data-open="booth"><span class="es">Mascotas</span><span class="en">Pets</span></button>
@@ -270,7 +272,8 @@ body{overflow:auto}
 
 <nav class="icons" aria-label="Apps">
 <button class="ic" data-open="about"><span class="ico c-w"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><span class="es">Sobre mí</span><span class="en">About me</span></button>
-<button class="ic" data-open="photos"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg></span><span class="es">Fotos de Marcas</span><span class="en">Brand Work</span></button>
+<button class="ic" data-open="photos"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg></span><span class="es">Videos</span><span class="en">Videos</span></button>
+<button class="ic" data-open="fotos"><span class="ico c-w" style="position:relative"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span class="soon"><span class="es">pronto</span><span class="en">soon</span></span></span><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></button>
 <button class="ic" data-open="services"><span class="ico c-f"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg></span><span class="es">Servicios</span><span class="en">Services</span></button>
 <button class="ic" data-open="stats"><span class="ico c-k"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>TikTok Stats</button>
 <button class="ic" data-open="rates"><span class="ico c-y"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><span class="es">Tarifas</span><span class="en">Rates</span></button>
@@ -303,8 +306,8 @@ body{overflow:auto}
 </div>
 </section>
 
-<section class="win" id="w-photos" aria-label="Fotos de Marcas">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Fotos de Marcas</span><span class="en">Brand Work</span></h2></div>
+<section class="win" id="w-photos" aria-label="Videos">
+<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Videos</span><span class="en">Videos</span></h2></div>
 <div class="bd">
 <div class="tabs" id="tabs"></div>
 <div class="grid" id="grid"></div>
@@ -317,6 +320,17 @@ body{overflow:auto}
 <div class="svc">
 <nav class="svl" id="svl" aria-label="Servicios"></nav>
 <div class="svd" id="svd"></div>
+</div>
+</section>
+
+<section class="win" id="w-fotos" aria-label="Fotos de Marcas">
+<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></h2></div>
+<div class="bd" style="text-align:center;padding:40px 28px">
+<div style="width:96px;height:96px;margin:0 auto 18px;border-radius:26px;background:var(--y);border:2.5px solid var(--ink);display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink)"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
+<h3 style="color:var(--f)"><span class="es">MUY PRONTO</span><span class="en">COMING SOON</span></h3>
+<p style="font-size:17px;max-width:460px;margin:0 auto 18px"><span class="es">Estoy preparando la galería con las fotos que he tomado para marcas, empresas y eventos.</span><span class="en">I'm putting together a gallery of the photos I've shot for brands, companies and events.</span></p>
+<div style="font:24px/1.1 'Gochi Hand',cursive;margin-bottom:18px"><span class="es">¿Necesitas fotos ya? ¡Escríbeme!</span><span class="en">Need photos now? Message me!</span></div>
+<a class="btn wa" href="#" target="_blank" rel="noopener"><span class="es">Pedir ejemplos por WhatsApp</span><span class="en">Ask for samples on WhatsApp</span></a>
 </div>
 </section>
 
@@ -415,7 +429,7 @@ body{overflow:auto}
 
 <nav class="dock" aria-label="Dock">
 <button class="hm" data-open="about" title="Sobre mí"><span class="ico c-w"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span></button>
-<button class="hm" data-open="photos" title="Fotos de Marcas"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg></span></button>
+<button class="hm" data-open="photos" title="Videos"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg></span></button>
 <button class="hm" data-open="services" title="Servicios"><span class="ico c-l"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg></span></button>
 <button class="hm" data-open="rates" title="Tarifas"><span class="ico c-y"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span></button>
 <button class="hm" data-open="booth" title="Mascotas"><span class="ico c-l"><svg class="fl" viewBox="0 0 24 24"><ellipse cx="5.2" cy="10.6" rx="2.1" ry="2.7" transform="rotate(-22 5.2 10.6)"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9" transform="rotate(-8 9.2 5.6)"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9" transform="rotate(8 14.8 5.6)"/><ellipse cx="18.8" cy="10.6" rx="2.1" ry="2.7" transform="rotate(22 18.8 10.6)"/><path d="M12 11.2c-3 0-6.3 4-6.3 6.7 0 2 1.5 3 3.1 3 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3.1-1 3.1-3 0-2.7-3.3-6.7-6.3-6.7z"/></svg></span></button>
@@ -484,7 +498,7 @@ const closeLook=()=>{const v=q('#lkimg');v.pause();q('#look').classList.remove('
 q('#lkx').onclick=closeLook;q('#lkp').onclick=()=>openLook(cur-1);q('#lkn').onclick=()=>openLook(cur+1);
 q('#look').onclick=e=>{if(e.target.id==='look')closeLook()};
 document.addEventListener('keydown',e=>{if(!q('#look').classList.contains('open'))return;if(e.key==='Escape')closeLook();if(e.key==='ArrowLeft')openLook(cur-1);if(e.key==='ArrowRight')openLook(cur+1)});
-const ORD=['services','photos','stats','rates','booth','contact'];
+const ORD=['services','photos','fotos','stats','rates','booth','contact'];
 function place(id){const w=q('#w-'+id),vw=innerWidth,vh=innerHeight;const ww=Math.min(w.offsetWidth||600,vw-24);let l,t;if(id==='about'){l=16;t=60;w.style.width=Math.min(vw-32,Math.max(560,vw/2-16))+'px';w.style.height=(vh-t-100)+'px'}else{const i=Math.max(0,ORD.indexOf(id));l=Math.max(12,vw-ww-126-i*22);t=70+i*24}w.style.left=l+'px';w.style.top=t+'px';w.style.maxHeight=(vh-t-100)+'px'}
 function openWin(id){if(mobile())qa('.win.open').forEach(x=>x.classList.remove('open'));const w=q('#w-'+id);const was=w.classList.contains('open');w.classList.add('open');if(!was&&!mobile())place(id);w.style.zIndex=++z;if(mobile())w.querySelector('.back').focus()}
 addEventListener('resize',()=>{const a=q('#w-about');if(!mobile()&&a.classList.contains('open'))place('about')});
