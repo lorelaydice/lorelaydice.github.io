@@ -556,7 +556,7 @@ const v=SV.find(x=>x.id===svc),msg=es?`Hola Lorelay, vi tu portafolio y quiero c
 q('#svd').innerHTML=`<h3>${(es?v.es:v.en).toUpperCase()}</h3><p class="lead">${es?v.des:v.den}</p>${v.meta?`<div class="meta">${es?v.meta:v.men}</div>`:''}<h4>${es?'Incluye':'Includes'}</h4><ul>${(es?v.inc:v.ien).map(i=>`<li>${i}</li>`).join('')}</ul>${v.ex?`<h4>${es?'Ejemplos':'Examples'}</h4><div class="ex${v.sq?' sq':''}">${v.ex.map(e=>`<img src="img/${e}.jpg" alt="" loading="lazy">`).join('')}</div><p class="exn">${es?v.exs:v.exe}${v.open?` · <a href="#" data-open="${v.open}">${es?'ver más':'see more'}</a>`:''}</p>`:''}<div class="row"><a class="btn" href="https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">${es?'Cotizar por WhatsApp':'Get a quote on WhatsApp'}</a></div>`}
 q('#svl').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;svc=b.dataset.s;renderSvc();q('#svd').scrollTop=0};
 /* Mascotas */
-const PETS=[{f:'pluto-1',n:'Pluto'},{f:'molly',n:'Molly'},{f:'pluto-2',n:'Pluto'}];
+const PETS=[{f:'pluto-1',n:'Pluto'},{f:'molly',n:'Molly'},{f:'tabaco',n:'Tabaco'},{f:'limon',n:'Limón'},{f:'pluto-2',n:'Pluto'},{f:'zeus',n:'Zeus'},{f:'ilonka',n:'Ilonka'}];
 {const pc=q('#pc');pc.insertAdjacentHTML('afterbegin',PETS.map((p,i)=>`<img src="img/${p.f}.jpg" alt="${p.n}"${i?'':' class="on"'}>`).join(''));
 q('#pgrid').innerHTML=PETS.map(p=>`<figure><img src="img/${p.f}.jpg" alt="${p.n}" loading="lazy"><figcaption>${p.n}</figcaption></figure>`).join('');
 let pi=0;const ims=pc.querySelectorAll('img');if(ims.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{ims[pi].classList.remove('on');pi=(pi+1)%ims.length;ims[pi].classList.add('on');q('#pcn').textContent=PETS[pi].n},5500)}
