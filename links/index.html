@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lorelay Dice · Links</title>
-<meta name="description" content="Creadora de contenido UGC, diseño y marketing en Medellín. Pide mis precios por WhatsApp.">
+<meta name="description" content="Creadora de contenido UGC, diseño y marketing en Medellín. ¡Colabora conmigo!">
 <meta property="og:title" content="Lorelay Dice · Links">
-<meta property="og:description" content="UGC, diseño y marketing desde Medellín. Pide mis precios por WhatsApp.">
+<meta property="og:description" content="UGC, diseño y marketing desde Medellín. ¡Colabora conmigo!">
 <meta property="og:image" content="https://lorelaydice.github.io/img/bunuelo.jpg">
 <meta name="theme-color" content="#FFE58A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +36,7 @@ a{color:inherit;text-decoration:none}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 .wa{background:var(--f);color:var(--w);padding:18px 18px;border-radius:24px}
 .wa .ic{width:50px;height:50px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none;border:2px solid var(--w)}
-.wa strong{display:block;font-size:19px;line-height:1.2}
+.wa strong{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:28px;line-height:1.05;letter-spacing:.01em}
 .wa small{display:block;font-size:15px;margin-top:4px;opacity:.95}
 .row{padding:15px 18px;justify-content:space-between;font-weight:700;font-size:17px}
 .pf{background:var(--w)}
@@ -61,7 +61,7 @@ a{color:inherit;text-decoration:none}
 
 <a class="btn wa" id="wa" href="https://wa.me/573001251442" target="_blank" rel="noopener">
 <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></span>
-<span><strong class="es">¿Tu marca necesita contenido que venda?</strong><strong class="en">Does your brand need content that sells?</strong><small class="es">Pídeme mis precios por WhatsApp</small><small class="en">Ask me for my rates on WhatsApp</small></span>
+<span><strong class="es">¡Colabora conmigo!</strong><strong class="en">Let's collaborate!</strong><small class="es">Escríbeme por WhatsApp y creemos contenido para tu marca</small><small class="en">Message me on WhatsApp and let's create content for your brand</small></span>
 </a>
 
 <a class="btn row pf" href="https://lorelaydice.github.io/"><span class="es">Mira mi portafolio</span><span class="en">See my portfolio</span><span class="arr" aria-hidden="true">→</span></a>
@@ -80,7 +80,7 @@ a{color:inherit;text-decoration:none}
 </main>
 <script>
 {
-const MSG={es:'Hola Lore, vi tu link y quiero saber tus precios para contenido de mi marca.',en:"Hi Lore! I saw your link and I'd love to know your rates for my brand."};
+const MSG={es:'Hola Lore, vi tu link y quiero colaborar contigo. ¿Me cuentas tus precios?',en:"Hi Lore! I saw your link and I'd love to collaborate. Could you share your rates?"};
 const R=document.documentElement,wa=document.getElementById('wa');
 function setLang(l){R.dataset.lang=l;R.lang=l;document.getElementById('l-es').setAttribute('aria-pressed',l==='es');document.getElementById('l-en').setAttribute('aria-pressed',l==='en');wa.href='https://wa.me/573001251442?text='+encodeURIComponent(MSG[l]);try{localStorage.setItem('ld-lang',l)}catch(e){}}
 document.getElementById('l-es').onclick=()=>setLang('es');document.getElementById('l-en').onclick=()=>setLang('en');
