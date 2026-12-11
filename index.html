@@ -1,552 +1,414 @@
 <!DOCTYPE html>
-<html lang="es" data-lang="es">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lorelay Dice Portafolio</title>
+<title>Lorelay Dice · Portafolio UGC</title>
+<meta name="description" content="Lorelay, creadora de contenido UGC en Medellín, Colombia. Videos para marcas de belleza, lifestyle, empresas y eventos. Español e inglés.">
+<meta property="og:title" content="Lorelay Dice · Portafolio UGC">
+<meta property="og:description" content="Creadora de contenido UGC en Medellín. Videos, servicios y contacto.">
+<meta property="og:image" content="https://lorelaydice.github.io/img/bunuelo.jpg">
+<meta property="og:url" content="https://lorelaydice.github.io/">
+<meta name="theme-color" content="#FFE58A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Gochi+Hand&family=Fraunces:opsz,wght,SOFT@9..144,600,100&family=Satisfy&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-/* VOICE occasion: a creator's personal site, playful and confident, Tropical Pop
-   IDEA her own Mac desktop: every section is an app window you open, drag and close
-   PICTURE the wallpaper itself: LORELAY in giant fuchsia Anton with "dice" in thin serif, windows floating over it
-   COLOUR pastel yellow ground #FFE58A, fuchsia #EC278B, electric lime #B7E52C, white, near-black ink
-   TYPE Anton for impact words, Instrument Serif for soft words, Gochi Hand for jokes, Inter for reading
-   LAYOUT laptop: menu bar, wallpaper, 3 windows open, icons on the right, dock; phone: iPhone home screen, each app opens full screen */
-:root{color-scheme:light;--y:#FFE58A;--f:#EC278B;--fd:#C81A72;--l:#B7E52C;--ink:#141414;--mut:#5a5a5a;--w:#fff;--line:#e6e6e6}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--y);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow:hidden}
-button{font:inherit;color:inherit;cursor:pointer}
-a{color:var(--fd)}
-img{max-width:100%;display:block}
-[data-lang=es] .en,[data-lang=en] .es{display:none!important}
-:focus-visible{outline:3px solid var(--f);outline-offset:2px}
-.bar{position:fixed;top:0;left:0;right:0;height:46px;z-index:900;display:flex;align-items:center;gap:26px;padding:0 20px;background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:15px}
-.bar b{font-size:17px}
-.bar b{font-weight:700}
-.bar .mn{background:none;border:0;padding:8px 2px;font-size:15px;font-weight:500}
-.bar .mn:hover{color:var(--fd)}
-.sp{flex:1}
-.lang{display:flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
-.lang button{border:0;background:none;padding:6px 18px;font-size:15px;font-weight:800;min-height:34px;cursor:pointer;letter-spacing:.03em}
-.lang{box-shadow:3px 3px 0 var(--ink);background:var(--w)}
-.lang button:hover{background:var(--y)}
-.lang button[aria-pressed=true]{background:var(--f);color:var(--w)}
-.desk{position:fixed;inset:0;overflow:hidden}
-.wn{position:absolute;left:3vw;top:max(58px,8vh);font-family:Anton,sans-serif;font-size:clamp(110px,21.5vw,340px);line-height:.88;color:var(--f);letter-spacing:-.01em;user-select:none;pointer-events:none}
-.wd{position:absolute;left:52vw;top:calc(max(58px,8vh) + clamp(95px,17vw,270px));font:italic clamp(70px,10vw,160px)/1 'Instrument Serif',serif;user-select:none;pointer-events:none}
-.stk{position:absolute;left:62vw;bottom:150px;transform:rotate(-7deg);background:var(--l);padding:8px 20px;border-radius:14px;font:clamp(24px,2.4vw,34px)/1.1 'Gochi Hand',cursive;box-shadow:0 6px 16px rgba(0,0,0,.12);user-select:none}
-.icons{position:absolute;right:22px;top:72px;display:grid;grid-template-columns:repeat(2,112px);gap:10px 8px;z-index:5}
-@media (min-width:761px){.icons .ico{width:78px;height:78px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.16)}.icons .ico svg{width:38px;height:38px}.icons .ic{font-size:14.5px;font-weight:700;padding:6px 4px;gap:8px;transition:transform .15s}.icons .ic:hover{transform:translateY(-4px)}.icons .ic:hover .ico{box-shadow:0 10px 24px rgba(236,39,139,.35)}}
-@media (min-width:761px) and (max-height:760px){.icons{top:62px;gap:2px 6px}.icons .ico{width:64px;height:64px;border-radius:18px}.icons .ico svg{width:32px;height:32px}.icons .ic{font-size:13px;gap:5px}}
-.ic{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:6px;border-radius:12px;font-size:12px;font-weight:600;text-align:center;line-height:1.2}
-.ic:hover{background:rgba(255,255,255,.45)}
-.ico{width:58px;height:58px;border-radius:15px;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.14)}
-.ico svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ico svg.fl{fill:currentColor;stroke:none}
-.c-f{background:var(--f);color:var(--w)}.c-l{background:var(--l);color:var(--ink)}.c-k{background:var(--ink);color:var(--y)}.c-w{background:var(--w);color:var(--f)}.c-y{background:var(--y);color:var(--ink);border:2px solid var(--ink)}.c-g{background:#25D366;color:var(--w)}
-.win{position:absolute;width:min(50vw,820px);max-width:calc(100vw - 24px);max-height:calc(100% - 150px);display:none;flex-direction:column;background:var(--w);border-radius:14px;box-shadow:0 22px 50px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06);overflow:hidden}
-.win.open{display:flex;animation:pop .18s ease-out}
-@keyframes pop{from{transform:scale(.96);opacity:0}}
-@media (prefers-reduced-motion:reduce){.win.open{animation:none}}
-.tb{height:46px;flex:none;display:flex;align-items:center;gap:9px;padding:0 10px;background:#f3f3f3;border-bottom:1px solid var(--line);cursor:grab;touch-action:none;user-select:none}
-.tb h2{position:absolute;left:0;right:0;text-align:center;margin:0;font-size:14px;font-weight:600;pointer-events:none}
-.dot{width:16px;height:16px;border-radius:50%;border:0;padding:0;position:relative;z-index:1}
-button.dot.r{width:40px;height:40px;margin:0 -6px 0 -8px;background:none;display:grid;place-items:center;border-radius:12px}
-button.dot.r::before{content:'\00d7';width:24px;height:24px;border-radius:50%;background:#FF5F57;color:#6b0b05;font:700 18px/24px Inter,sans-serif;text-align:center}
-button.dot.r:hover{background:rgba(0,0,0,.07)}
-button.dot.r:hover::before{background:#e8453d;color:#fff}
-.dot.r{background:none}.dot.yy{background:#FEBC2E}.dot.g{background:#28C840}
-.back{display:none}
-.bd{overflow:auto;padding:20px 24px 24px}
-.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;flex:1}
-.about .ph{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:64% 45%;border-radius:16px}
-.about h3{font-size:clamp(44px,4.8vw,76px);color:var(--f);margin:2px 0 10px}
-.about .hi{font:clamp(26px,2.4vw,36px)/1.1 'Gochi Hand',cursive;margin-bottom:6px}
-.about p{font-size:clamp(16px,1.25vw,19px)}
-.about>div{display:flex;flex-direction:column;justify-content:center}
-.dark{background:var(--ink);color:var(--w)}
-.dark .tb{background:#262626;border-color:#333}
-h3{font:400 40px/1.05 Anton,sans-serif;margin:0 0 6px;letter-spacing:.005em}
-.ser{font-family:'Instrument Serif',serif;font-size:26px;line-height:1.15}
-.it{font-style:italic}
-p{margin:0 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
-.chip{padding:4px 11px;border-radius:999px;background:#f2f2f2;font-size:13px;font-weight:600}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;border:0;background:var(--f);color:var(--w);font-weight:700;font-size:15px;text-decoration:none}
-.btn:hover{background:var(--fd)}
-.btn.alt{background:var(--ink)}
-.btn.lime{background:var(--l);color:var(--ink)}
-.btn.ghost{background:#f1f1f1;color:var(--ink)}
-.svc{display:grid;grid-template-columns:220px minmax(0,1fr);flex:1;min-height:0}
-.svl{background:#f5f5f5;border-right:1px solid var(--line);padding:14px 10px;overflow:auto;display:flex;flex-direction:column;gap:4px}
-.svl button{display:flex;align-items:center;gap:10px;text-align:left;border:0;background:none;padding:9px 10px;border-radius:10px;font-size:14px;font-weight:600;min-height:44px}
-.svl button:hover{background:#ebebeb}
-.svl button[aria-pressed=true]{background:var(--f);color:var(--w)}
-.svl .sw{width:12px;height:12px;border-radius:4px;flex:none;border:1.5px solid var(--ink)}
-.svd{overflow:auto;padding:22px 26px 26px}
-.svd h3{color:var(--ink);font-size:clamp(34px,3.4vw,52px)}
-.svd .lead{font-size:18px;margin:4px 0 16px}
-.svd h4{margin:0 0 8px;font-size:13px;color:var(--mut);font-weight:700}
-.svd ul{margin:0 0 18px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.svd li{background:#f6f6f6;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:500}
-.svd li::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--l);border:1.5px solid var(--ink);margin-right:8px}
-.ex{display:flex;gap:8px;margin-bottom:8px}
-.ex img{width:84px;aspect-ratio:9/16;object-fit:cover;border-radius:8px}
-.ex.sq img{width:calc(50% - 4px);max-width:220px;aspect-ratio:1}
-.exn{font-size:14px;margin-bottom:18px}
-.meta{background:var(--y);border:2px dashed var(--ink);border-radius:12px;padding:12px 14px;font-size:15px;margin-bottom:18px}
-.pc{position:absolute;right:30px;bottom:30px;width:170px;height:170px;border-radius:30px;overflow:hidden;z-index:6;border:0;padding:0;background:var(--w);box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
-.pc img.on{opacity:1}
-.pc .pn{position:absolute;left:8px;bottom:8px;padding:2px 9px;border-radius:999px;background:rgba(255,255,255,.92);font-size:12px;font-weight:700}
-.pc .pt{position:absolute;right:8px;top:8px;padding:2px 8px;border-radius:999px;background:var(--f);color:var(--w);font-size:11px;font-weight:700}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
-.pgrid figure{margin:0;border-radius:16px;overflow:hidden;background:#f4f4f4}
-.pgrid img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.pgrid figcaption{padding:6px 10px;font-size:14px;font-weight:700}
-.phb{position:relative;border:0;padding:0;background:none;display:block;width:100%;border-radius:16px;overflow:hidden}
-.phb .phpl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;padding:10px 18px 10px 10px;border-radius:999px;background:rgba(255,255,255,.92);font-weight:700;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:nowrap;transition:transform .2s}
-.phb:hover .phpl{transform:translate(-50%,-50%) scale(1.06)}
-.phb .phpl i{width:36px;height:36px;border-radius:50%;background:var(--f);display:grid;place-items:center}
-.phb .phpl i::before{content:"";margin-left:3px;border-left:12px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
-.hv{position:fixed;inset:0;z-index:1000;background:rgba(20,20,20,.86);display:none;align-items:center;justify-content:center;padding:20px;flex-direction:column;gap:14px}
-.hv.open{display:flex}
-.hv video{width:min(92vw,1100px);max-height:80vh;aspect-ratio:16/9;border-radius:16px;background:#000}
-.soon{position:absolute;top:-7px;right:-12px;background:var(--f);color:#fff;font:700 10px/1 Inter,sans-serif;padding:4px 6px;border-radius:999px;border:2px solid var(--y);transform:rotate(8deg)}
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.tab{border:0;background:#f1f1f1;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;min-height:36px}
-.tab[aria-pressed=true]{background:var(--f);color:var(--w)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.cv{position:relative;border:0;padding:0;border-radius:10px;overflow:hidden;aspect-ratio:9/16;background:#eee}
-.cv img{width:100%;height:100%;object-fit:cover;transition:transform .25s}
-.cv:hover img{transform:scale(1.04)}
-.cv span{position:absolute;left:6px;bottom:6px;right:6px;text-align:left;padding:3px 8px;border-radius:8px;background:rgba(255,255,255,.9);font-size:11px;font-weight:700;line-height:1.3}
-.note{font-size:13px;color:var(--mut);margin-top:12px}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
-.num{font:400 clamp(44px,5.4vw,84px)/1 Anton,sans-serif;color:var(--l)}
-.num.yy{color:var(--y)}
-.lab{font-size:15px;color:#d8d8d8;margin-top:4px}
-.viral{margin-top:16px;padding-top:12px;border-top:1px solid #333;font-size:14px;color:#ddd}
-.price{font:400 54px/1 Anton,sans-serif;color:var(--f)}
-.conds{list-style:none;padding:0;margin:14px 0;display:grid;gap:7px;font-size:14px}
-.conds li{display:grid;grid-template-columns:7.5em 1fr;gap:8px;padding-bottom:7px;border-bottom:1px dashed #ddd}
-.conds b{font-weight:700}
-.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.contact{display:grid;gap:10px}
-.cl{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:#f6f6f6;text-decoration:none;color:var(--ink)}
-.cl:hover{background:#efefef}
-.cl .ico{width:42px;height:42px;border-radius:11px;box-shadow:none}
-.cl .ico svg{width:22px;height:22px}
-.cl small{display:block;color:var(--mut);font-size:13px}
-.notif{position:absolute;right:16px;top:58px;width:330px;z-index:6;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;padding:14px 16px;box-shadow:0 10px 28px rgba(0,0,0,.14);display:flex;gap:12px;align-items:flex-start}
-.notif img{width:60px;height:60px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--l)}
-.notif p{font-size:14px;margin:2px 0 10px}
-.notif .x{margin-left:auto;background:none;border:0;font-size:20px;line-height:1;padding:2px 6px;color:var(--mut)}
-.notif .btn{min-height:38px;padding:8px 16px;font-size:14px}
-.dock{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:800;display:flex;gap:10px;padding:9px 12px;background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:22px;max-width:calc(100vw - 24px)}
-.dock a,.dock button{border:0;padding:0;background:none;display:block;border-radius:14px;transition:transform .15s}
-.dock a:hover,.dock button:hover{transform:translateY(-6px)}
-.dock .ico{width:52px;height:52px;border-radius:14px}
-.dock .ico svg{width:26px;height:26px}
-.dock .sep{width:1px;background:rgba(0,0,0,.15);margin:4px 2px}
-.look{position:fixed;inset:0;z-index:1000;background:rgba(20,20,20,.82);display:none;align-items:center;justify-content:center;padding:20px}
-.look.open{display:flex}
-.lk{display:grid;grid-template-columns:auto 300px;gap:22px;align-items:center;max-height:100%;background:var(--w);border-radius:18px;padding:18px;max-width:880px}
-.lk video{max-height:min(78vh,720px);height:min(78vh,720px);aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000;display:block}
-.cv .pl{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(255,255,255,.88);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.25)}
-.cv .pl::before{content:"";margin-left:4px;border-left:14px solid var(--f);border-top:9px solid transparent;border-bottom:9px solid transparent}
-.lk .cli{font-size:13px;font-weight:700;color:var(--fd)}
-.lk h4{font:400 32px/1.05 Anton,sans-serif;margin:6px 0 10px}
-.lkn{display:flex;gap:8px;margin-top:16px}
-.lkn button{min-width:44px;min-height:44px;border-radius:999px;border:0;background:#f1f1f1;font-size:18px}
-
-.pet{position:fixed;left:0;bottom:88px;width:88px;height:70px;z-index:4;will-change:transform;touch-action:manipulation}
-.pet svg{width:88px;height:70px;overflow:visible;display:block;transition:transform .2s}
-.pet.left svg{transform:scaleX(-1)}
-.pet .ctx{transform-box:fill-box;transform-origin:center}
-.pet.left .ctx{transform:scaleX(-1)}
-.pet .lg,.pet .tail,.pet .ear,.pet .hd,.pet .up{transform-box:view-box}
-.pet .lg{transform-origin:var(--o)}
-.pet.walk .la{animation:stepA .36s ease-in-out infinite alternate}
-.pet.walk .lb{animation:stepB .36s ease-in-out infinite alternate}
-@keyframes stepA{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
-@keyframes stepB{from{transform:rotate(16deg)}to{transform:rotate(-16deg)}}
-.pet.walk .up{animation:bob .18s ease-in-out infinite alternate}
-@keyframes bob{to{transform:translateY(-2px)}}
-.pet .tail{transform-origin:34px 62px;animation:wag .45s ease-in-out infinite alternate}
-.pet.happy .tail{animation-duration:.14s}
-@keyframes wag{from{transform:rotate(-10deg)}to{transform:rotate(14deg)}}
-.pet .ear{transform-origin:103px 21px;animation:ear 1.6s ease-in-out infinite alternate}
-@keyframes ear{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
-.pet .hd{transform-origin:104px 50px;transition:transform .25s}
-.pet.happy .hd{animation:bark .32s ease-in-out 3}
-@keyframes bark{50%{transform:rotate(-9deg) translateY(-3px)}}
-.pet .tg,.pet .zzh,.pet .shut{display:none}
-.pet.happy .tg{display:inline}
-.pet.sleep .shut{display:inline}
-.pet.sleep .zzh{display:block}
-.pet.sleep .open{display:none}
-.pet.sleep .lg{opacity:0}
-.pet.sleep .up{transform:translateY(15px)}
-.pet.sleep .hd{transform:rotate(16deg) translate(-2px,4px)}
-.pet.sleep .tail{animation:none;transform:rotate(40deg)}
-.zzh{position:absolute;right:0;top:-6px;width:40px;height:40px;pointer-events:none}
-.pet.left .zzh{right:auto;left:6px}
-.zzh span{position:absolute;left:0;bottom:0;font:700 16px Inter,sans-serif;color:var(--ink);opacity:0;animation:zz 2.4s linear infinite}
-.zzh span:nth-child(2){animation-delay:.8s}.zzh span:nth-child(3){animation-delay:1.6s}
-@keyframes zz{from{opacity:0;transform:translate(0,0)}30%{opacity:1}to{opacity:0;transform:translate(14px,-26px)}}
-.bub{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:2px;white-space:nowrap;background:var(--w);border:2.5px solid var(--ink);border-radius:14px;padding:6px 12px;font:20px/1.1 'Gochi Hand',cursive;color:var(--ink);box-shadow:3px 3px 0 var(--ink);opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
-.bub b{color:var(--f);font-weight:400}
-.bub::after{content:'';position:absolute;left:50%;top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:var(--ink)}
-.pet.happy .bub{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(-4px)}
-@media (max-width:760px){.pet{bottom:96px;transform-origin:bottom left}}
-@media (prefers-reduced-motion:reduce){.pet .tail,.pet .ear,.zzh span{animation:none;opacity:1}}
-.chispa{position:fixed;width:9px;height:9px;border-radius:2px;pointer-events:none;z-index:1200;animation:chispa .9s cubic-bezier(.15,.7,.4,1) forwards}
-@keyframes chispa{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
-@media (max-width:760px){
-body{overflow:auto}
-#notif{display:none!important}
-.icons{gap:26px 8px!important;margin-top:8px}
-.icons .ico{width:66px;height:66px;border-radius:18px}
-.icons .ic{font-size:12.5px;gap:8px}
-.bar .lang button{padding:7px 20px;font-size:16px}
-.bar{justify-content:space-between}
-.pc{position:relative;right:auto!important;bottom:auto!important;top:auto!important;display:block;margin:22px 4px 0 auto;width:124px!important;height:124px!important;border-radius:26px}
-.pc .pt{font-size:10px;padding:2px 7px;top:6px;right:6px}
-.pc .pn{font-size:11px;left:6px;bottom:6px}
-.svc{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
-.svl{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px}
-.svl button{flex:none;white-space:nowrap}
-.svd{padding:18px 16px 40px}
-.svd ul{grid-template-columns:minmax(0,1fr)}
-.bar{gap:10px}.bar .mn{display:none}
-.desk{position:relative;min-height:100%;padding:60px 16px 110px}
-.wn{position:relative;left:0;top:0;font-size:clamp(84px,27vw,150px)}
-.wd{position:relative;left:auto;top:auto;font-size:clamp(54px,17vw,90px);text-align:right;margin-top:-20px}
-.stk{position:relative;left:auto;bottom:auto;display:inline-block;margin:6px 0 18px;font-size:24px}
-.icons{position:relative;right:auto;top:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 4px}
-.ic{font-size:11px;font-weight:600;padding:2px}
-.ico{width:60px;height:60px}
-.notif{position:relative;right:auto;top:auto;width:auto;margin-top:22px}
-.win{position:fixed!important;left:0!important;top:0!important;width:100%!important;max-width:none;height:100%;max-height:none!important;border-radius:0;z-index:950!important}
-.tb{cursor:default;height:50px}
-.tb .dot,.tb button.dot.r{display:none}
-.tb .back{display:inline-flex;align-items:center;gap:4px;background:none;border:0;font-size:18px;padding:0 6px;font-weight:600;color:var(--fd);min-height:44px;position:relative;z-index:1}
-.dark .tb .back{color:var(--l)}
-.tb h2{font-size:15px}
-.bd{padding:18px 16px 40px}
-.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.about{grid-template-columns:minmax(0,1fr)}
-.about .ph{aspect-ratio:4/3}
-#w-about{height:100%!important}
-.dock{gap:14px;padding:10px 14px}
-.dock .hm{display:none}
-.lk{grid-template-columns:minmax(0,1fr);overflow:auto;padding:14px}
-.lk video{height:62vh;max-height:62vh;margin:0 auto}
+html{scroll-behavior:smooth}body{margin:0;background:#FFE58A;overflow-x:hidden}
+a{color:#141414}a:hover{color:#C81A72}
+.L-es .en,.L-en .es{display:none!important}
+.tb{display:flex;align-items:center;gap:9px;height:52px;padding:0 22px;background:#F2F2F2;position:relative}
+.tb i{width:15px;height:15px;border-radius:50%;display:block;transition:transform .2s}.tb:hover i{transform:scale(1.25)}
+.tb b{position:absolute;left:0;right:0;text-align:center;font-size:15px;pointer-events:none}
+.st{position:absolute;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:#141414;animation:flo 5s ease-in-out infinite;animation-delay:var(--f);transform:rotate(var(--r))}
+.st>span{width:84px;height:84px;border-radius:24px;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.18);animation:pop .7s cubic-bezier(.3,1.6,.5,1) backwards;animation-delay:var(--d);transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s}
+.st:hover>span{transform:scale(1.16) rotate(-6deg);box-shadow:0 16px 32px rgba(236,39,139,.45)}
+.st svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.st em{font-style:normal;font-size:14px;font-weight:600;color:#141414;animation:fadeIn .6s backwards;animation-delay:calc(var(--d) + .2s)}
+.st:hover,.st:hover em{color:#141414}
+.lt{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) backwards}
+.bt{font-size:13px!important;font-weight:700!important;letter-spacing:1.6px;text-transform:uppercase;transition:transform .2s cubic-bezier(.3,1.6,.5,1),box-shadow .2s}.bt:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 24px rgba(0,0,0,.2)}
+.sw{transform-origin:50% 0;transform:rotate(var(--r));animation:swing 6s ease-in-out infinite;position:relative}
+.sw:hover{animation-play-state:paused}
+.tk{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}.sw:hover .tk{transform:scale(1.05)}
+@keyframes swing{0%{transform:rotate(calc(var(--r) - 3deg))}25%{transform:rotate(calc(var(--r) + 2deg)) translateX(2px)}50%{transform:rotate(calc(var(--r) - 1.5deg))}75%{transform:rotate(calc(var(--r) + 3.5deg)) translateX(-2px)}100%{transform:rotate(calc(var(--r) - 3deg))}}
+.vc{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.vc:hover{transform:translateY(-10px) rotate(-1.2deg)}
+.vc video{transition:box-shadow .35s}.vc:hover video{box-shadow:0 22px 40px rgba(0,0,0,.3)}
+.sp{position:absolute;left:50%;top:50%;width:9px;height:9px;border-radius:2px;pointer-events:none;animation:spark .9s cubic-bezier(.15,.7,.4,1) forwards}
+.nl{text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 12px;border-radius:999px;transition:background .2s}.nl:hover{background:#fff;color:#141414}
+@keyframes flo{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-12px) rotate(var(--r))}}
+@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-30deg)}}
+@keyframes up{from{opacity:0;transform:translateY(80px) rotate(4deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes vin{from{opacity:0;transform:translateY(40px) scale(.94)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.1)}}
+@keyframes slide{0%{transform:translateX(calc(100% + 260px)) rotate(12deg)}100%{}}
+@keyframes spark{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+@keyframes bob{50%{transform:translateY(8px)}}
+@keyframes rvUp{from{opacity:0;transform:translateY(28px)}}
+@keyframes rvWin{0%{opacity:0;transform:translateY(90px) scale(.96)}22%{opacity:1;transform:none}82%{opacity:1;transform:none}100%{opacity:.55;transform:scale(.97)}}
+@keyframes pxY{from{transform:translateY(60px)}to{transform:translateY(-60px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes heroOut{to{opacity:0;transform:translateY(-80px) scale(.97)}}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes ttl{from{clip-path:inset(0 0 100% 0);transform:translateY(50px) skewY(3deg)}to{clip-path:inset(0 0 -10% 0);transform:none}}
+@supports (animation-timeline: view()){
+.rv{animation:rvUp cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 15% cover 28%}
+.ttl{animation:ttl cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 20% cover 32%}
+.rw{animation:rvWin ease-in-out both;animation-timeline:view();animation-range:entry 0% exit 100%}
+.pbar{animation:grow linear both;animation-timeline:scroll(root)}
+.hout{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:0 760px}
 }
+
+.vrow{display:flex;gap:18px;overflow-x:auto;padding:14px 0 10px;scrollbar-width:thin}
+.vcard{flex:0 0 calc((100% - 72px) / 5)}
+.vcard video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block}
+.vcard .bd{margin-top:12px;text-align:center}.vcard .bd span{display:inline-block;background:#EC278B;color:#fff;font-size:14px;font-weight:800;padding:6px 14px;border-radius:999px}
+.tab{border:0;cursor:pointer;font-family:Inter,sans-serif;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;background:#fff;color:#141414;transition:background .25s,color .25s,transform .25s}
+.tab.on{background:#141414;color:#fff;transform:scale(1.06)}
+.svi{padding:16px 12px;margin:0 -12px;border-top:2px solid rgba(255,255,255,.4);display:flex;justify-content:space-between;align-items:center;border-radius:10px;cursor:pointer;transition:background .25s,color .25s,padding-left .25s}
+.svi span{font-size:20px;transition:transform .25s}.svi.on{background:#FFE58A;color:#141414;padding-left:22px}.svi.on span{transform:translateX(6px)}
+.lg{border:0;cursor:pointer;padding:7px 18px;font-weight:800;font-family:Inter,sans-serif;transition:background .25s;background:#fff;color:#141414}.lg.on{background:#EC278B;color:#fff}
+#stage{position:absolute;left:50%;top:0;width:1440px;height:780px;transform-origin:50% 0;transform:translateX(-50%) scale(var(--s,1))}
+.mhero{display:none}
+.pdot{height:9px;width:9px;border-radius:999px;background:rgba(255,255,255,.35);transition:width .4s,background .4s}.pdot.on{width:26px;background:#FFE58A}
+#ptrack img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.6s cubic-bezier(.2,.8,.2,1);transform:scale(1.15)}#ptrack .on img{transform:scale(1)}
+#ptrack>div{flex:0 0 100%;height:100%;overflow:hidden}
+.chispa{position:fixed;width:9px;height:9px;border-radius:2px;pointer-events:none;z-index:1200;animation:spark .9s cubic-bezier(.15,.7,.4,1) forwards}
+.hv{position:fixed;inset:0;z-index:1000;background:rgba(20,20,20,.86);display:none;align-items:center;justify-content:center;padding:20px;flex-direction:column;gap:14px}
+.hv.open{display:flex}.hv video{width:min(92vw,1100px);max-height:80vh;aspect-ratio:16/9;border-radius:16px;background:#000}
+.hv button{border:0;cursor:pointer;background:#fff;color:#141414;padding:14px 26px;border-radius:999px;font-family:Inter,sans-serif}
+:focus-visible{outline:3px solid #EC278B;outline-offset:3px}
+@media (max-width:1100px){
+.g2{grid-template-columns:1fr!important;gap:40px!important}
+#svpanel{min-height:0!important}
+#pbox{margin:0 auto}
+}
+@media (max-width:760px){
+header{padding:0 14px!important}
+#top{height:auto!important;padding:20px 0 90px;margin-top:0!important}
+#stage,.scrollhint{display:none!important}
+.hout{position:relative!important}
+.mhero{display:block;padding:10px 18px 0;text-align:center}
+.mname{font-family:Anton,sans-serif;font-size:min(27vw,130px);line-height:.9;color:#EC278B}
+.mname em{display:block;font-family:'Instrument Serif',serif;color:#141414;font-size:.5em;margin-top:-.1em;padding-left:30%}
+.mstk{display:inline-block;background:#B7E52C;padding:8px 18px;border-radius:12px;transform:rotate(-4deg);font-family:'Instrument Serif',serif;font-size:26px;margin:6px 0 26px}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 6px}
+.mgrid .st{position:static!important;animation:none;transform:none}
+.mgrid .st>span{width:64px;height:64px;border-radius:18px}.mgrid .st svg{width:30px;height:30px}.mgrid .st em{font-size:12px}
+main,#R>div:nth-of-type(2){padding-left:10px!important;padding-right:10px!important}
+.g2{padding:36px 22px 40px!important}
+section h1,section h2{font-size:clamp(44px,13vw,64px)!important}
+#sobre img{width:100%!important;height:auto!important;aspect-ratio:4/5}
+.vhead{flex-direction:column;align-items:flex-start!important;gap:18px}
+.vhead>div:last-child{flex-wrap:wrap}
+.vcard{flex-basis:62%}
+.says3{display:flex!important;overflow-x:auto;padding-bottom:8px}.says3>div{flex:0 0 72%}
+.tk4{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:26px 16px!important}
+.tk4 .tk>div:first-child{font-size:40px!important}
+#tiktok>div:last-child{padding:40px 18px 44px!important}
+#pbox{width:100%!important;height:auto!important;aspect-ratio:1}
+#svwrap>div:first-child>div:last-child{grid-template-columns:1fr!important}
+#svpanel [style*="font-size: 84px"]{font-size:54px!important}
+#svpanel>div{transform:none!important}
+footer>div:last-child{flex-direction:column;gap:14px;text-align:center}
+footer>div:last-child>div{flex-wrap:wrap;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="bar">
-<b>Lorelay</b>
-<span class="sp"></span>
-<div class="lang" role="group" aria-label="Idioma / Language">
-<button id="l-es" aria-pressed="true">ES</button><button id="l-en" aria-pressed="false">EN</button>
+<div id="R" class="L-es" style="overflow-x: clip; min-height: 100vh; display: flex; flex-direction: column; font-family: Inter, sans-serif; color: #141414; background: #FFE58A">
+
+<div class="pbar" style="position: fixed; left: 0; top: 0; width: 100%; height: 4px; background: #EC278B; transform-origin: 0 50%; z-index: 100"></div>
+
+<header style="position: sticky; top: 0; z-index: 90; height: 56px; display: flex; align-items: center; gap: 18px; padding: 0 22px; background: rgba(255,229,138,.82); backdrop-filter: blur(14px)">
+<a href="#top" style="text-decoration: none; display: flex; align-items: baseline; gap: 6px"><span style="font-family: Anton, sans-serif; font-size: 24px; color: #EC278B">LORELAY</span><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 22px">dice</span></a>
+<div role="group" aria-label="Idioma" style="margin-left: auto; display: flex; border: 2px solid #141414; border-radius: 999px; overflow: hidden; font-weight: 700; box-shadow: 3px 3px 0 #141414">
+<button type="button" id="l-es" class="lg">ES</button>
+<button type="button" id="l-en" class="lg">EN</button>
 </div>
 </header>
 
-<main class="desk" id="desk">
-<div class="wn" aria-hidden="true">LORELAY</div>
-<div class="wd" aria-hidden="true">dice</div>
-<div class="stk"><span class="es">hola, soy Lore</span><span class="en">hi, I'm Lore</span></div>
-
-<nav class="icons" aria-label="Apps">
-<button class="ic" data-open="about"><span class="ico c-w"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><span class="es">Sobre mí</span><span class="en">About me</span></button>
-<button class="ic" data-open="photos"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg></span><span class="es">Videos</span><span class="en">Videos</span></button>
-<button class="ic" data-open="fotos"><span class="ico c-w" style="position:relative"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span class="soon"><span class="es">pronto</span><span class="en">soon</span></span></span><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></button>
-<button class="ic" data-open="services"><span class="ico c-f"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg></span><span class="es">Servicios</span><span class="en">Services</span></button>
-<button class="ic" data-open="stats"><span class="ico c-k"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>TikTok Stats</button>
-<button class="ic" data-open="rates"><span class="ico c-y"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><span class="es">Tarifas</span><span class="en">Rates</span></button>
-<button class="ic" data-open="booth"><span class="ico c-l"><svg class="fl" viewBox="0 0 24 24"><ellipse cx="5.2" cy="10.6" rx="2.1" ry="2.7" transform="rotate(-22 5.2 10.6)"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9" transform="rotate(-8 9.2 5.6)"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9" transform="rotate(8 14.8 5.6)"/><ellipse cx="18.8" cy="10.6" rx="2.1" ry="2.7" transform="rotate(22 18.8 10.6)"/><path d="M12 11.2c-3 0-6.3 4-6.3 6.7 0 2 1.5 3 3.1 3 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3.1-1 3.1-3 0-2.7-3.3-6.7-6.3-6.7z"/></svg></span><span class="es">Mascotas</span><span class="en">Pets</span></button>
-<button class="ic" data-open="contact"><span class="ico c-w"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><span class="es">Contacto</span><span class="en">Contact</span></button>
+<section id="top" style="position: relative; height: 780px; overflow: hidden; margin-top: -10px">
+<div class="hout" style="position: absolute; inset: 0"><div id="stage">
+<div style="position: absolute; inset: 0; transition: transform .4s cubic-bezier(.2,.8,.2,1); " id="far">
+<div style="position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-family: Anton, sans-serif; font-size: 230px; line-height: .9; color: #EC278B; white-space: nowrap"><span class="lt" style="animation-delay: .05s">L</span><span class="lt" style="animation-delay: .11s">O</span><span class="lt" style="animation-delay: .17s">R</span><span class="lt" style="animation-delay: .23s">E</span><span class="lt" style="animation-delay: .29s">L</span><span class="lt" style="animation-delay: .35s">A</span><span class="lt" style="animation-delay: .41s">Y</span></div>
+<div class="lt" style="position: absolute; left: 700px; top: 385px; font-family: 'Instrument Serif', serif; font-style: italic; font-size: 150px; animation-delay: .6s">dice</div>
+</div>
+<div style="position: absolute; inset: 0; transition: transform .4s cubic-bezier(.2,.8,.2,1); " id="near">
+<div style="position: absolute; left: 360px; top: 432px; background: #B7E52C; padding: 10px 22px; border-radius: 14px; transform: rotate(-5deg); font-family: 'Instrument Serif', serif; font-size: 34px; box-shadow: 0 6px 16px rgba(0,0,0,.12); animation: pop .7s 1s cubic-bezier(.3,1.6,.5,1) backwards"><span class="es">hola, soy Lore</span><span class="en">hi, I'm Lore</span></div>
+<nav aria-label="Apps">
+<a href="#sobre" class="st" style="left: 170px; top: 110px; --r: -8deg; --d: .5s; --f: 0s"><span style="background: #fff; color: #EC278B"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><em><span class="es">Sobre mí</span><span class="en">About me</span></em></a>
+<a href="#trabajo" class="st" style="left: 520px; top: 56px; --r: 6deg; --d: .62s; --f: -.6s"><span style="background: #EC278B; color: #fff"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg></span><em>Videos</em></a>
+<a href="#trabajo" class="st" style="left: 860px; top: 60px; --r: -5deg; --d: .74s; --f: -1.2s"><span style="background: #fff; color: #EC278B"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><em><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></em></a>
+<a href="#servicios" class="st" style="left: 1170px; top: 130px; --r: 8deg; --d: .86s; --f: -1.8s"><span style="background: #EC278B; color: #fff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></svg></span><em><span class="es">Servicios</span><span class="en">Services</span></em></a>
+<a href="#says" class="st" style="left: 190px; top: 490px; --r: 7deg; --d: 1.34s; --f: -4.2s"><span style="background: #12298C; color: #fff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><em>Lorelay Says</em></a>
+<a href="#tiktok" class="st" style="left: 1190px; top: 450px; --r: -6deg; --d: 1.1s; --f: -3s"><span style="background: #141414; color: #FFE58A"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><em>TikTok Stats</em></a>
+<a href="#servicios" class="st" style="left: 1010px; top: 570px; --r: 5deg; --d: 1.22s; --f: -3.6s"><span style="background: #fff; color: #141414; border: 2px solid #141414; box-sizing: border-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></span><em><span class="es">Tarifas</span><span class="en">Rates</span></em></a>
+<a href="#juntas" class="st" style="left: 430px; top: 600px; --r: -4deg; --d: 1.46s; --f: -4.8s"><span style="background: #fff; color: #EC278B"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><em><span class="es">Contacto</span><span class="en">Contact</span></em></a>
 </nav>
+</div>
+</div></div>
+<div class="mhero" aria-label="Apps">
+<div class="mname"><span class="lt" style="animation-delay:.05s">LORELAY</span><em class="lt" style="animation-delay:.3s">dice</em></div>
+<div class="mstk"><span class="es">hola, soy Lore</span><span class="en">hi, I'm Lore</span></div>
+<div class="mgrid"></div>
+</div>
+<a href="#sobre" class="scrollhint" style="position: absolute; left: 50%; bottom: 62px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 2px; font-family: 'Gochi Hand', cursive; font-size: 24px; text-decoration: none"><span class="es">baja para ver todo</span><span class="en">scroll to see more</span>
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" style="animation: bob 1.4s ease-in-out infinite"><path d="M12 4v15M5 12l7 7 7-7"/></svg></a>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 50px; background: #141414; color: #FFE58A; overflow: hidden; display: flex; align-items: center">
+<div style="display: flex; gap: 40px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 22px; letter-spacing: 2px; animation: mq 24s linear infinite; width: max-content">
+<span>UGC ✦ LIFESTYLE ✦ BELLEZA ✦ VIAJES ✦ EXPERIENCIAS ✦ MEDELLÍN ✦ ESPAÑOL · ENGLISH ✦</span><span>UGC ✦ LIFESTYLE ✦ BELLEZA ✦ VIAJES ✦ EXPERIENCIAS ✦ MEDELLÍN ✦ ESPAÑOL · ENGLISH ✦</span><span>UGC ✦ LIFESTYLE ✦ BELLEZA ✦ VIAJES ✦ EXPERIENCIAS ✦ MEDELLÍN ✦ ESPAÑOL · ENGLISH ✦</span><span>UGC ✦ LIFESTYLE ✦ BELLEZA ✦ VIAJES ✦ EXPERIENCIAS ✦ MEDELLÍN ✦ ESPAÑOL · ENGLISH ✦</span>
+</div></div>
+</section>
 
-<section class="win" id="w-about" aria-label="Sobre mí">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2>IMG_hola.jpg</h2></div>
-<div class="bd about">
-<button class="phb" id="phb" aria-label="Ver mi video de presentación"><img class="ph" src="img/hola.jpg" alt="Lorelay sonriendo en el metro de Medellín"><span class="phpl"><i></i><span class="es">Ver mi video</span><span class="en">Watch my video</span></span></button>
+<div style="display: flex; flex-direction: column; gap: 56px; padding: 56px 20px 0">
+
+<section id="sobre" class="rw" style="background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.16); scroll-margin-top: 80px">
+<div class="tb"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b><span class="es">Sobre mí</span><span class="en">About me</span></b></div>
+<div class="g2" style="position: relative; padding: 70px 70px 80px; display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 70px; align-items: center">
+<div class="rv" style="position: relative">
+<img src="img/hola.jpg" alt="Lorelay sonriendo en el metro de Medellín" style="width: 430px; height: 560px; object-fit: cover; border-radius: 26px; display: block; transform: rotate(-2deg)">
+<a href="#" id="phb" class="bt" style="position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: flex; align-items: center; gap: 12px; background: #fff; padding: 10px 24px 10px 10px; border-radius: 999px; font-weight: 700; font-size: 18px; text-decoration: none; box-shadow: 0 8px 22px rgba(0,0,0,.2)"><span style="width: 44px; height: 44px; border-radius: 50%; background: #EC278B; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></span><span class="es">Ver mi video</span><span class="en">Watch my video</span></a>
+</div>
+<div style="position: relative">
+<div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #EC278B; letter-spacing: 2px">01 · <span class="es">SOBRE MÍ</span><span class="en">ABOUT ME</span></div>
+<div class="rv" style="font-family: 'Instrument Serif', serif; font-size: 56px; margin-top: 8px"><span class="es">¡hola!</span><span class="en">hi there!</span></div>
+<h1 class="ttl" style="margin: 0 0 22px; font-family: Anton, sans-serif; font-weight: 400; font-size: 120px; line-height: .95; color: #EC278B"><span class="es">SOY LORELAY</span><span class="en">I'M LORELAY</span></h1>
+<p class="rv es" style="margin: 0 0 24px; font-size: 20px; line-height: 1.6">Soy creadora de contenido UGC y me encanta convertir ideas en historias visuales auténticas, creativas y memorables. Creo contenido para marcas de lifestyle, belleza, viajes, experiencias y moda, y les doy vida a productos, lugares y experiencias desde una mirada fresca y cercana.</p>
+<p class="rv en" style="margin: 0 0 24px; font-size: 20px; line-height: 1.6">I'm a UGC content creator who loves turning ideas into authentic, creative and memorable visual stories. I make content for lifestyle, beauty, travel, experience and fashion brands, bringing products, places and experiences to life with a fresh, relatable point of view.</p>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px"><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600">Medellín, Colombia</span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600">Español · English</span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600">UGC</span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600">UX/UI</span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600">Marketing</span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600"><span class="es">Redes sociales</span><span class="en">Social media</span></span><span style="background: #F2F2F2; padding: 9px 15px; border-radius: 999px; font-size: 15px; font-weight: 600"><span class="es">Fotografía</span><span class="en">Photography</span></span></div>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#servicios" class="bt" style="background: #141414; color: #fff; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none"><span class="es">Ver servicios</span><span class="en">See services</span></a><a href="#trabajo" class="bt" style="background: #EC278B; color: #fff; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none"><span class="es">Ver mi trabajo</span><span class="en">See my work</span></a><a href="#" target="_blank" rel="noopener" class="bt wa" style="background: #B7E52C; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none"><span class="es">Escríbeme</span><span class="en">Message me</span></a></div>
+</div>
+</div>
+</section>
+
+<section id="trabajo" class="rw" style="background: #FFF4C9; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.16); scroll-margin-top: 80px">
+<div class="tb"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b>Videos</b></div>
+<div style="position: relative; padding: 50px 40px 60px">
+<div class="vhead" style="position: relative; display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 36px">
+<div><div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #C81A72; letter-spacing: 2px">02 · VIDEOS</div><h2 class="ttl" style="margin: 8px 0 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 110px; line-height: .95"><span class="es">MI TRABAJO</span><span class="en">MY WORK</span></h2></div>
+<div class="rv" style="display: flex; gap: 8px">
+<span id="tabs" style="display: contents"></span>
+</div>
+</div>
+<div id="vrow" class="vrow"></div>
+
+</div>
+</section>
+
+<section id="says" class="rw" style="background: #12298C; color: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.18); scroll-margin-top: 80px">
+<div class="tb" style="background: #0D1F6B; color: #fff"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b>Lorelay Says · in English</b></div>
+<div style="display: flex; height: 8px"><span style="flex: 2; background: #FCD116"></span><span style="flex: 1; background: #003893"></span><span style="flex: 1; background: #CE1126"></span></div>
+<div class="g2" style="position: relative; padding: 60px 50px 64px; display: grid; grid-template-columns: 390px minmax(0, 1fr); gap: 50px; align-items: center">
 <div>
-<div class="hi"><span class="es">¡hola!</span><span class="en">hi there!</span></div>
-<h3><span class="es">SOY LORELAY</span><span class="en">I'M LORELAY</span></h3>
-<p class="es">Soy creadora de contenido UGC y me encanta convertir ideas en historias visuales auténticas, creativas y memorables. Creo contenido para marcas de lifestyle, belleza, viajes, experiencias y moda, y les doy vida a productos, lugares y experiencias desde una mirada fresca y cercana.</p>
-<p class="en">I'm a UGC content creator who loves turning ideas into authentic, creative and memorable visual stories. I make content for lifestyle, beauty, travel, experience and fashion brands, bringing products, places and experiences to life with a fresh, relatable point of view.</p>
-<div class="chips"><span class="chip">Medellín, Colombia</span><span class="chip">Español · English</span><span class="chip">UGC</span><span class="chip">UX/UI</span><span class="chip">Marketing</span><span class="chip"><span class="es">Redes sociales</span><span class="en">Social media</span></span><span class="chip"><span class="es">Fotografía</span><span class="en">Photography</span></span></div>
-<div class="row"><button class="btn alt" data-open="services"><span class="es">Ver servicios</span><span class="en">See services</span></button><button class="btn" data-open="photos"><span class="es">Ver mi trabajo</span><span class="en">See my work</span></button><a class="btn lime wa" href="#" target="_blank" rel="noopener"><span class="es">Escríbeme</span><span class="en">Message me</span></a></div>
+<div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #F2EF9C; letter-spacing: 2px">03 · LORELAY SAYS</div>
+<h2 class="ttl" style="margin: 14px 0 0; font-family: Fraunces, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 84px; line-height: .92">Lorelay<br>Says</h2>
+<div class="rv" style="font-family: Satisfy, cursive; font-size: 34px; color: #F2EF9C; margin: 6px 0 22px">your local friend in Colombia</div>
+<div class="rv" style="background: #fff; color: #12298C; border-radius: 16px; padding: 20px 22px; font-size: 17px; line-height: 1.55; font-weight: 600; margin-bottom: 18px">Travel tips, food spots, day trips and Spanish lessons from Medellín, made for tourists, expats and anyone dreaming of Colombia.</div>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px"><span style="background: #CE1126; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 14px">Spanish</span><span style="background: #CE1126; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 14px">Food</span><span style="background: #CE1126; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 14px">Day trips</span><span style="background: #CE1126; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 14px">Tips</span></div>
+<div class="rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px"><a href="https://www.instagram.com/lorelaysays" target="_blank" rel="noopener" class="bt" style="background: #F2EF9C; color: #12298C; padding: 16px 26px; border-radius: 999px; font-weight: 800; text-decoration: none">Follow @lorelaysays</a><span style="font-size: 12px; font-weight: 800; letter-spacing: 3px; color: #F2EF9C">HECHO EN COLOMBIA</span></div>
+</div>
+<div class="says3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px">
+<div class="vc rv"><div style="position: relative"><video src="vid/guia-bricks.mp4" poster="img/bricks-3partes.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Collab · Bricks</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Tour guide for a day</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Guiding a group around Medellín with Bricks.</div></div></div>
+<div class="vc rv"><div style="position: relative"><video src="vid/santa-elena.mp4" poster="img/santa-elena.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Day trip</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Santa Elena, Medellín</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Outdoor plans in the mountains above the city.</div></div></div>
+<div class="vc rv"><div style="position: relative"><video src="vid/restaurante.mp4" poster="img/restaurante.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Food</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">A food spot in Medellín</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Where locals actually go to eat.</div></div></div>
 </div>
 </div>
 </section>
 
-<section class="win" id="w-photos" aria-label="Videos">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Videos</span><span class="en">Videos</span></h2></div>
-<div class="bd">
-<div class="tabs" id="tabs"></div>
-<div class="grid" id="grid"></div>
-<p class="note"><span class="es">Toca una portada para ver el video completo.</span><span class="en">Tap a cover to watch the full video.</span></p>
+<section id="servicios" class="rw" style="position: relative; z-index: 3; background: #EC278B; color: #fff; border-radius: 24px; box-shadow: 0 24px 50px rgba(0,0,0,.16); scroll-margin-top: 80px">
+<div class="tb" style="background: #C81A72; color: #fff; border-radius: 24px 24px 0 0"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b><span class="es">Servicios</span><span class="en">Services</span></b></div>
+<div id="svwrap" class="g2" style="position: relative; border-radius: 0 0 24px 24px; padding: 70px 70px 80px; display: grid; grid-template-columns: minmax(0, 1fr) 470px; gap: 60px; align-items: center">
+<div style="position: relative">
+<div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #FFE58A; letter-spacing: 2px">04 · <span class="es">SERVICIOS Y TARIFAS</span><span class="en">SERVICES AND RATES</span></div>
+<h2 class="ttl" style="margin: 8px 0 10px; font-family: Anton, sans-serif; font-weight: 400; font-size: 110px; line-height: .95"><span class="es">MIS SERVICIOS</span><span class="en">MY SERVICES</span></h2>
+<div class="rv" style="font-family: 'Gochi Hand', cursive; font-size: 22px; color: #FFE58A; margin-bottom: 22px"><span class="es">pasa el mouse por un servicio para ver qué incluye →</span><span class="en">hover over a service to see what's included →</span></div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; font-size: 21px; font-weight: 600">
+<span id="svl" style="display: contents"></span>
+</div>
+</div>
+<div id="svpanel" style="position: relative; min-height: 470px; display: flex; align-items: center"></div>
 </div>
 </section>
 
-<section class="win" id="w-services" aria-label="Servicios">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Servicios</span><span class="en">Services</span></h2></div>
-<div class="svc">
-<nav class="svl" id="svl" aria-label="Servicios"></nav>
-<div class="svd" id="svd"></div>
+<section id="tiktok" class="rw" style="background: #FFFBEA; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.16); scroll-margin-top: 80px">
+<div class="tb"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b>TikTok Stats</b></div>
+<div style="padding: 60px 70px 64px; text-align: center">
+<div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #C81A72; letter-spacing: 2px">05 · TIKTOK</div>
+<h2 class="ttl" style="margin: 10px 0 4px; font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 64px; line-height: 1.05"><span class="es">Mi TikTok en números</span><span class="en">My TikTok in numbers</span></h2>
+<div class="rv" style="font-family: 'Gochi Hand', cursive; font-size: 26px; margin-bottom: 40px"><span class="es">gente real viendo</span><span class="en">real people watching</span></div>
+<div style="position: relative; max-width: 1120px; margin: 0 auto">
+<svg viewBox="0 0 1120 60" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -30px; right: -30px; top: 0; width: calc(100% + 60px); height: 60px"><path d="M0,6 Q560,58 1120,6" fill="none" stroke="#141414" stroke-width="2"/></svg>
+<span aria-hidden="true" style="position: absolute; left: -36px; top: -2px; width: 16px; height: 16px; border-radius: 50%; background: #EC278B"></span>
+<div class="tk4" style="position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; padding: 0 10px">
+<div class="rv" style="position: relative; padding-top: 30px"><div class="sw" style="--r: -4deg; animation-delay: 0s"><span style="position: absolute; left: 50%; top: -14px; width: 14px; height: 32px; margin-left: -7px; border-radius: 3px; background: #141414; z-index: 2"></span><div class="tk" style="background: #fff; color: #141414; border: 1.5px solid #141414; border-radius: 18px; padding: 38px 18px 32px; text-align: center; box-shadow: 0 14px 28px rgba(0,0,0,.14)"><div style="font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 60px; line-height: 1">5.8K</div><div style="margin-top: 12px; font-weight: 600; font-size: 15px"><span class="es">seguidores</span><span class="en">followers</span></div></div></div></div>
+<div style="margin-top: 18px"><div class="rv" style="position: relative; padding-top: 30px"><div class="sw" style="--r: 3deg; animation-delay: -1.2s"><span style="position: absolute; left: 50%; top: -14px; width: 14px; height: 32px; margin-left: -7px; border-radius: 3px; background: #141414; z-index: 2"></span><div class="tk" style="background: #F2EC9B; color: #141414; border: 1.5px solid #141414; border-radius: 18px; padding: 38px 18px 32px; text-align: center; box-shadow: 0 14px 28px rgba(0,0,0,.14)"><div style="font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 60px; line-height: 1">377K</div><div style="margin-top: 12px; font-weight: 600; font-size: 15px"><span class="es">me gusta</span><span class="en">likes</span></div></div></div></div></div>
+<div style="margin-top: 18px"><div class="rv" style="position: relative; padding-top: 30px"><div class="sw" style="--r: -2deg; animation-delay: -2.4s"><span style="position: absolute; left: 50%; top: -14px; width: 14px; height: 32px; margin-left: -7px; border-radius: 3px; background: #141414; z-index: 2"></span><div class="tk" style="background: #141414; color: #fff; border-radius: 18px; padding: 38px 18px 32px; text-align: center; box-shadow: 0 14px 28px rgba(0,0,0,.14)"><div style="font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 60px; line-height: 1">574.7K</div><div style="margin-top: 12px; font-weight: 600; font-size: 15px"><span class="es">vistas en 7 días</span><span class="en">views in 7 days</span></div></div></div></div></div>
+<div class="rv" style="position: relative; padding-top: 30px"><div class="sw" style="--r: 4deg; animation-delay: -3.6s"><span style="position: absolute; left: 50%; top: -14px; width: 14px; height: 32px; margin-left: -7px; border-radius: 3px; background: #141414; z-index: 2"></span><div class="tk" style="background: #EC278B; color: #141414; border-radius: 18px; padding: 38px 18px 32px; text-align: center; box-shadow: 0 14px 28px rgba(0,0,0,.14)"><div style="font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 60px; line-height: 1">49.9K</div><div style="margin-top: 12px; font-weight: 600; font-size: 15px"><span class="es">compartidos</span><span class="en">shares</span></div></div></div></div>
+</div>
+</div>
+<p class="rv" style="margin: 26px 0 26px; font-size: 13px; color: #555"><span class="es">Datos al 1 de diciembre de 2026, impulsados por el video viral de Halloween “ya casi es 31”.</span><span class="en">Data as of December 1, 2026, boosted by my viral Halloween video “ya casi es 31”.</span></p>
+<a href="https://www.tiktok.com/@lorelaydice" class="bt rv" style="display: inline-block; background: #fff; border: 1.5px solid #141414; padding: 14px 28px; border-radius: 999px; font-weight: 700; text-decoration: none"><span class="es">Ver mi TikTok</span><span class="en">See my TikTok</span></a>
 </div>
 </section>
 
-<section class="win" id="w-fotos" aria-label="Fotos de Marcas">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Fotos de Marcas</span><span class="en">Brand Photos</span></h2></div>
-<div class="bd" style="text-align:center;padding:40px 28px">
-<div style="width:96px;height:96px;margin:0 auto 18px;border-radius:26px;background:var(--y);border:2.5px solid var(--ink);display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink)"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
-<h3 style="color:var(--f)"><span class="es">MUY PRONTO</span><span class="en">COMING SOON</span></h3>
-<p style="font-size:17px;max-width:460px;margin:0 auto 18px"><span class="es">Estoy preparando la galería con las fotos que he tomado para marcas, empresas y eventos.</span><span class="en">I'm putting together a gallery of the photos I've shot for brands, companies and events.</span></p>
-<div style="font:24px/1.1 'Gochi Hand',cursive;margin-bottom:18px"><span class="es">¿Necesitas fotos ya? ¡Escríbeme!</span><span class="en">Need photos now? Message me!</span></div>
-<a class="btn wa" href="#" target="_blank" rel="noopener"><span class="es">Pedir ejemplos por WhatsApp</span><span class="en">Ask for samples on WhatsApp</span></a>
+<section id="juntas" class="rw" style="background: #141414; color: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.2); scroll-margin-top: 80px">
+<div class="tb" style="background: #2A2A2A; color: #fff"><i style="background: #FF5F57"></i><i style="background: #FEBC2E"></i><i style="background: #28C840"></i><b><span class="es">Contacto</span><span class="en">Contact</span></b></div>
+<div class="g2" style="position: relative; padding: 70px; display: grid; grid-template-columns: minmax(0, 1fr) 470px; gap: 60px; align-items: center">
+<div style="position: relative">
+<div class="rv" style="font-family: Anton, sans-serif; font-size: 22px; color: #B7E52C; letter-spacing: 2px">06 · <span class="es">CONTACTO</span><span class="en">CONTACT</span></div>
+<div style="height: 22px"></div>
+<h2 class="ttl" style="margin: 0 0 32px; font-family: Anton, sans-serif; font-weight: 400; font-size: 104px; line-height: .95"><span class="es">¿TRABAJAMOS<br><span style="color: #EC278B">JUNTAS?</span></span><span class="en">LET'S WORK<br><span style="color: #EC278B">TOGETHER</span></span></h2>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 12px">
+<div style="position: relative"><a href="#" target="_blank" rel="noopener" class="bt wa spk" style="display: block; background: #25D366; color: #141414; padding: 18px 30px; border-radius: 999px; font-weight: 800; text-decoration: none">WhatsApp</a>
 </div>
-</section>
-
-<section class="win dark" id="w-stats" aria-label="TikTok Stats">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2>TikTok Stats.app</h2></div>
-<div class="bd">
-<div class="stats">
-<div><div class="num">5,8K</div><div class="lab"><span class="es">seguidores</span><span class="en">followers</span></div></div>
-<div><div class="num">377K</div><div class="lab"><span class="es">me gusta</span><span class="en">likes</span></div></div>
-<div><div class="num yy">574,7K</div><div class="lab"><span class="es">vistas en 7 días</span><span class="en">views in 7 days</span></div></div>
-<div><div class="num yy">49,9K</div><div class="lab"><span class="es">compartidos</span><span class="en">shares</span></div></div>
+<a href="https://www.instagram.com/lorelaydice" target="_blank" rel="noopener" class="bt" style="background: #EC278B; color: #fff; padding: 18px 30px; border-radius: 999px; font-weight: 700; text-decoration: none">Instagram</a><a href="https://www.tiktok.com/@lorelaydice" target="_blank" rel="noopener" class="bt" style="background: #fff; color: #141414; padding: 18px 30px; border-radius: 999px; font-weight: 700; text-decoration: none">TikTok</a>
 </div>
-<p class="viral"><span class="es">Seguidores y me gusta al 1 de diciembre de 2026. Vistas y compartidos: mi video viral de Halloween "ya casi es 31" en su primera semana.</span><span class="en">Followers and likes as of December 1, 2026. Views and shares: my viral Halloween video "ya casi es 31" in its first week.</span></p>
-<a class="btn lime" href="https://www.tiktok.com/@lorelaydice" target="_blank" rel="noopener"><span class="es">Ver mi TikTok</span><span class="en">See my TikTok</span></a>
 </div>
-</section>
-
-<section class="win" id="w-rates" aria-label="Tarifas">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Tarifas</span><span class="en">Rates</span></h2></div>
-<div class="bd">
-<h3><span class="es">VIDEOS UGC</span><span class="en">UGC VIDEOS</span></h3>
-<div class="ser"><span class="es">desde</span><span class="en">from</span></div>
-<div class="price">$120.000 COP</div>
-<div class="ser it" style="font-size:20px"><span class="es">por video, paquetes a tu medida</span><span class="en">per video, custom packages available</span></div>
-<ul class="conds">
-<li><b><span class="es">Pago</span><span class="en">Payment</span></b><span><span class="es">50% de anticipo y 50% antes de la entrega final.</span><span class="en">50% upfront, 50% before final delivery.</span></span></li>
-<li><b><span class="es">Entrega</span><span class="en">Delivery</span></b><span><span class="es">3 a 7 días hábiles desde que recibo el producto, el brief y el anticipo.</span><span class="en">3–7 business days after I receive the product, brief and deposit.</span></span></li>
-<li><b><span class="es">Guion</span><span class="en">Script</span></b><span><span class="es">Lo apruebas antes de grabar.</span><span class="en">You approve it before filming.</span></span></li>
-<li><b><span class="es">Ajustes</span><span class="en">Revisions</span></b><span><span class="es">Una ronda por video.</span><span class="en">One round per video.</span></span></li>
-<li><b><span class="es">Uso</span><span class="en">Usage</span></b><span><span class="es">Según canales, finalidad y plazo acordados.</span><span class="en">Based on agreed channels, purpose and term.</span></span></li>
-<li><b>Extras</b><span><span class="es">Derechos de uso extendidos, material crudo, hooks extra y nuevas versiones se cotizan aparte.</span><span class="en">Extended usage rights, raw footage, extra hooks and new versions are quoted separately.</span></span></li>
-</ul>
-<a class="btn wa" href="#" target="_blank" rel="noopener"><span class="es">Pedir paquetes por WhatsApp</span><span class="en">Ask for packages on WhatsApp</span></a>
+<div class="rv" style="position: relative">
+<div id="pbox" style="position: relative; width: 470px; height: 470px; border-radius: 26px; overflow: hidden; background: #2A2A2A; box-shadow: 0 24px 50px rgba(0,0,0,.4)">
+<div id="ptrack" style="display: flex; height: 100%; transition: transform 1.1s cubic-bezier(.77,0,.18,1)"></div>
+<div style="position: absolute; left: 16px; bottom: 16px; background: #fff; color: #141414; padding: 8px 16px; border-radius: 999px; font-weight: 800" id="pname">Pluto</div>
+<div style="position: absolute; right: 16px; top: 16px; background: #EC278B; color: #fff; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 14px"><span class="es">Mascotas</span><span class="en">Pets</span></div>
 </div>
-</section>
-
-<section class="win" id="w-booth" aria-label="Mascotas">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Mascotas</span><span class="en">Pets</span></h2></div>
-<div class="bd">
-<div style="font:clamp(28px,2.6vw,38px)/1.1 'Gochi Hand',cursive;margin-bottom:8px"><span class="es">¡Mándame la foto de tu mascota!</span><span class="en">Send me a photo of your pet!</span></div>
-<p style="font-size:17px"><span class="es">Las fotos aparecen en el carrusel de abajo a la derecha, junto a Pluto. Escríbeme por WhatsApp, adjunta la foto y cuéntame cómo se llama.</span><span class="en">Photos show up in the carousel at the bottom right, next to Pluto. Message me on WhatsApp, attach the photo and tell me its name.</span></p>
-<a class="btn" id="petwa" href="#" target="_blank" rel="noopener"><span class="es">Enviar foto por WhatsApp</span><span class="en">Send photo on WhatsApp</span></a>
-<h4 style="margin:22px 0 10px;font-size:13px;color:var(--mut)"><span class="es">Amigos de Pluto</span><span class="en">Pluto's friends</span></h4>
-<div class="pgrid" id="pgrid"></div>
-</div>
-</section>
-
-<section class="win" id="w-contact" aria-label="Contacto">
-<div class="tb"><button class="dot r" data-close aria-label="Cerrar"></button><span class="dot yy"></span><span class="dot g"></span><button class="back" data-close>‹ <span class="es">Inicio</span><span class="en">Home</span></button><h2><span class="es">Contacto</span><span class="en">Contact</span></h2></div>
-<div class="bd">
-<h3><span class="es">TRABAJEMOS JUNTAS</span><span class="en">LET'S WORK TOGETHER</span></h3>
-<p class="ser it" style="font-size:22px"><span class="es">¡Hagamos magia!</span><span class="en">Let's make some magic!</span></p>
-<div class="contact">
-<a class="cl wa" href="#" target="_blank" rel="noopener"><span class="ico c-g"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></span><span><b>WhatsApp</b><small>+57 300 125 1442</small></span></a>
-<div class="cl"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><span style="flex:1"><b><span class="es">Correo</span><span class="en">Email</span></b><small>lorelaydice@gmail.com</small></span><button class="btn ghost" id="copy" style="min-height:40px;padding:6px 14px;font-size:13px"><span class="es">Copiar</span><span class="en">Copy</span></button></div>
-<a class="cl" href="https://www.instagram.com/lorelaydice" target="_blank" rel="noopener"><span class="ico c-l"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span><span><b>Instagram</b><small>@lorelaydice</small></span></a>
-<a class="cl" href="https://www.tiktok.com/@lorelaydice" target="_blank" rel="noopener"><span class="ico c-k"><svg viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c.5 3 2.5 4.5 5 5"/></svg></span><span><b>TikTok</b><small>@lorelaydice</small></span></a>
+<div id="pdots" style="display: flex; gap: 8px; margin-top: 16px; justify-content: center"></div>
+<div style="margin-top: 10px; text-align: center; font-family: 'Gochi Hand', cursive; font-size: 24px; color: #FFE58A"><span class="es">¡manda la foto de tu mascota!</span><span class="en">send me a photo of your pet!</span></div>
 </div>
 </div>
 </section>
-<button class="pc" id="pc" data-open="booth" aria-label="Mascotas"><span class="pt"><span class="es">Mascotas</span><span class="en">Pets</span></span><span class="pn" id="pcn">Pluto</span></button>
-<div class="pet" id="pet" aria-label="Pluto, el perrito de Lorelay">
-<button class="bub" data-open="contact"><span class="es">Contáctame</span><span class="en">Contact me</span></button>
-<svg viewBox="0 0 140 110" aria-hidden="true">
-<defs><clipPath id="pbody"><path d="M30 64C30 48 50 44 70 46C88 47 104 50 112 62C118 72 114 86 100 88C84 92 50 90 38 84C31 80 30 72 30 64Z"/></clipPath></defs>
-<ellipse cx="72" cy="104" rx="46" ry="5" fill="rgba(0,0,0,.14)"/>
-<g class="lg lb" style="--o:40px 74px;--b:40px 102px"><rect x="34" y="70" width="12" height="32" rx="6" fill="#e4e4e4" stroke="#141414" stroke-width="3"/></g>
-<g class="lg la" style="--o:88px 74px;--b:88px 102px"><rect x="82" y="70" width="12" height="32" rx="6" fill="#e4e4e4" stroke="#141414" stroke-width="3"/></g>
-<g class="up">
-<g class="tail"><path d="M36 62C24 58 17 48 19 36" fill="none" stroke="#141414" stroke-width="10" stroke-linecap="round"/><path d="M36 62C24 58 17 48 19 36" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="19" cy="35" r="4.5" fill="#141414"/></g>
-<path d="M101 49L111 54" stroke="#141414" stroke-width="17" stroke-linecap="round"/>
-<path d="M30 64C30 48 50 44 70 46C88 47 104 50 112 62C118 72 114 86 100 88C84 92 50 90 38 84C31 80 30 72 30 64Z" fill="#fff" stroke="#141414" stroke-width="3"/>
-<path d="M101 49L111 54" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
-<g clip-path="url(#pbody)"><path d="M48 44C58 41 76 42 82 47C80 57 66 61 55 58C47 55 45 49 48 44Z" fill="#141414"/><circle cx="38" cy="73" r="7" fill="#141414"/><circle cx="74" cy="80" r="4" fill="#141414"/></g>
-<g fill="#8f8177"><circle cx="103" cy="68" r="1.1"/><circle cx="107" cy="73" r="1"/><circle cx="101" cy="76" r="1.2"/><circle cx="108" cy="80" r=".9"/><circle cx="96" cy="72" r=".9"/><circle cx="104" cy="84" r="1"/></g>
-<g class="hd">
-<path d="M96 30C96 18 106 14 114 15C122 16 128 22 129 30C136 31 140 36 139 42C138 48 132 50 126 49C122 54 104 56 98 46C95 41 95 35 96 30Z" fill="#fff" stroke="#141414" stroke-width="3"/>
-<path d="M106 17C114 13 125 20 125.5 28C126 35 119 38 113.5 35.5C108.5 33 104 24 106 17Z" fill="#141414"/>
-<g class="open"><circle cx="118.5" cy="28" r="3.6" fill="#fff"/><circle cx="119.3" cy="28.4" r="2.2" fill="#141414"/><circle cx="120" cy="27.4" r=".8" fill="#fff"/></g>
-<path class="shut" d="M114.5 29.5Q118.5 32 122.5 29.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
-<ellipse cx="137.5" cy="37.5" rx="3.6" ry="3" fill="#141414"/>
-<path d="M130 45.5Q134 48 137.5 45" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
-<path class="tg" d="M131.5 46.5Q133 53 136 52Q137.5 50 136.5 46.5Z" fill="#EC278B"/>
-<circle cx="125" cy="43" r="2.6" fill="#F7A8C8"/>
-<g class="ear"><path d="M99 24L102 5Q104 1 108 3Q115 6 119 13Q117 16 113 14L108 12L107 21Z" fill="#141414" stroke="#141414" stroke-width="2" stroke-linejoin="round"/></g>
-<g fill="#8f8177"><circle cx="127" cy="41" r="1"/><circle cx="130" cy="43.5" r=".9"/><circle cx="126" cy="45" r=".8"/></g>
-</g>
-</g>
-<g class="lg la" style="--o:48px 76px;--b:48px 102px"><rect x="42" y="72" width="13" height="31" rx="6.5" fill="#fff" stroke="#141414" stroke-width="3"/></g>
-<g class="lg lb" style="--o:96px 76px;--b:96px 102px"><rect x="90" y="72" width="13" height="31" rx="6.5" fill="#fff" stroke="#141414" stroke-width="3"/></g>
-</svg>
-<div class="zzh"><span>z</span><span>z</span><span>Z</span></div>
-</div>
-</main>
 
-
-<nav class="dock" aria-label="Dock">
-<a class="wa" href="#" target="_blank" rel="noopener" title="WhatsApp"><span class="ico c-g"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/></svg></span></a>
-<a href="https://www.instagram.com/lorelaydice" target="_blank" rel="noopener" title="Instagram"><span class="ico c-f"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></span></a>
-<a href="https://www.tiktok.com/@lorelaydice" target="_blank" rel="noopener" title="TikTok"><span class="ico c-k"><svg viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c.5 3 2.5 4.5 5 5"/></svg></span></a>
-</nav>
-
-<div class="hv" id="hv" role="dialog" aria-modal="true" aria-label="Video de presentación"><video id="hvv" controls playsinline preload="none" poster="img/hola.jpg"><source src="vid/hola.mp4" type="video/mp4"></video><button class="btn alt" id="hvx"><span class="es">Cerrar</span><span class="en">Close</span></button></div>
-<div class="look" id="look" role="dialog" aria-modal="true" aria-label="Vista rápida">
-<div class="lk">
-<video id="lkimg" controls playsinline preload="metadata"></video>
-<div>
-<div class="cli" id="lkcli"></div>
-<h4 id="lkt"></h4>
-<p id="lkd" style="font-size:15px"></p>
-<div class="lkn"><button id="lkp" aria-label="Anterior">‹</button><button id="lkx" class="btn alt" style="min-height:44px"><span class="es">Cerrar</span><span class="en">Close</span></button><button id="lkn" aria-label="Siguiente">›</button></div>
 </div>
+<footer style="flex: 1 0 auto; min-height: 150px; margin-top: 56px; display: flex; flex-direction: column; justify-content: flex-end">
+<div style="height: 56px; background: #EC278B; color: #fff; overflow: hidden; display: flex; align-items: center; transform: rotate(-1.2deg); margin: 0 -20px 26px">
+<div style="display: flex; gap: 40px; white-space: nowrap; font-family: Anton, sans-serif; font-size: 24px; letter-spacing: 2px; animation: mq 18s linear infinite; width: max-content">
+<span>¿TRABAJAMOS JUNTAS? ✦ LET'S WORK TOGETHER ✦ UGC HECHO EN MEDELLÍN ✦</span><span>¿TRABAJAMOS JUNTAS? ✦ LET'S WORK TOGETHER ✦ UGC HECHO EN MEDELLÍN ✦</span><span>¿TRABAJAMOS JUNTAS? ✦ LET'S WORK TOGETHER ✦ UGC HECHO EN MEDELLÍN ✦</span><span>¿TRABAJAMOS JUNTAS? ✦ LET'S WORK TOGETHER ✦ UGC HECHO EN MEDELLÍN ✦</span>
+</div></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 0 40px 30px; font-weight: 700; font-size: 15px">
+<a href="#top" style="display: flex; align-items: baseline; gap: 8px; text-decoration: none"><span style="font-family: Anton, sans-serif; font-size: 34px; color: #EC278B">LORELAY</span><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 30px">dice</span></a>
+<div style="display: flex; gap: 22px"><a class="nl" href="https://www.instagram.com/lorelaydice" target="_blank" rel="noopener">Instagram</a><a class="nl" href="https://www.tiktok.com/@lorelaydice" target="_blank" rel="noopener">TikTok</a><a class="nl" href="https://www.youtube.com/@lorelaydice" target="_blank" rel="noopener">YouTube</a><a class="nl wa" href="#" target="_blank" rel="noopener">WhatsApp</a></div>
+<a href="#top" class="nl">© 2026 Lorelay Dice · <span class="es">volver arriba ↑</span><span class="en">back to top ↑</span></a>
 </div>
+</footer>
 </div>
 
+<div class="hv" id="hv" role="dialog" aria-modal="true" aria-label="Video de presentación"><video id="hvv" controls playsinline preload="none" poster="img/hola.jpg"><source src="vid/hola.mp4" type="video/mp4"></video><button type="button" id="hvx"><span class="es">Cerrar</span><span class="en">Close</span></button></div>
 <script>
-{
+
+const SVCS = [
+ [['Contenido UGC','UGC content'],['Videos y fotos naturales, grabados como los haría una clienta real, para anuncios, redes y tu página web.','Natural videos and photos, shot the way a real customer would, for ads, social media and your website.'],[['Guion y hooks','Grabación y edición vertical','Versiones para anuncios','En español o en inglés'],['Script and hooks','Vertical filming and editing','Ad-ready versions','In Spanish or English']],['img/spa-dia.jpg','img/arus-wifi.jpg','img/spa-hidratacion.jpg','img/spa-pov.jpg','img/arus-tegusta.jpg'],['Relax Home Spa y ARUS','Relax Home Spa and ARUS']],
+ [['Manejo de redes','Social media management'],['Me encargo de tus cuentas: planeo, creo, publico y reviso qué está funcionando.','I take care of your accounts: I plan, create, post and review what is working.'],[['Calendario mensual','Reels, historias y posts','Publicación','Informe mensual'],['Monthly calendar','Reels, stories and posts','Posting','Monthly report']],['img/spa-cabina.jpg','img/spa-papa.jpg','img/spa-aceite.jpg','img/spa-hidratacion.jpg','img/spa-dia.jpg'],['Manejo las redes de Relax Home Spa','I manage Relax Home Spa’s social media']],
+ [['Fotografía de eventos','Event photography'],['Cubro tu evento con fotos y videos listos para publicar en redes.','I cover your event with photos and videos ready to post on social media.'],[['Cubrimiento fotográfico','Videos cortos para historias','Edición','Entrega digital'],['Photo coverage','Short videos for stories','Editing','Digital delivery']],['img/navi-arus.jpg','img/velas-arus.jpg',null,null,null],['Eventos de fin de año de ARUS','ARUS year-end events']],
+ [['Estrategia de marketing','Marketing strategy'],['Un plan para que tu marca sepa qué decir, dónde decirlo y a quién.','A plan so your brand knows what to say, where to say it and who to say it to.'],[['Análisis de marca y competencia','Pilares de contenido','Calendario y formatos','Métricas para medir'],['Brand and competitor analysis','Content pillars','Calendar and formats','Metrics to track']],[],['','']],
+ [['Diseño de piezas','Graphic design'],['Piezas para redes y para imprimir con la identidad de tu marca.','Social media and print pieces that follow your brand identity.'],[['Posts y carruseles','Portadas e historias','Flyers e impresos','Todos los formatos'],['Posts and carousels','Covers and stories','Flyers and print','Every format and size']],['img/concordia-etiqueta.jpg','img/concordia-bolsa.jpg'],['Café Concordia: etiqueta y empaque','Café Concordia: label and packaging']],
+ [['Diseño UX/UI','UX/UI design'],['Interfaces claras y bonitas para apps y páginas web, pensadas en cómo las usa la gente.','Clear, beautiful interfaces for apps and websites, designed around how people actually use them.'],[['Investigación y flujos','Wireframes','Diseño visual de pantallas','Sistema de componentes'],['User research and flows','Wireframes','Visual screen design','Component system']],[],['','']],
+ [['Diseño interactivo','Interactive design'],['Experiencias web que la gente quiere explorar: portafolios, landing pages y micrositios con animaciones e interacción.','Web experiences people want to explore: portfolios, landing pages and microsites with animation and interaction.'],[['Concepto y dirección visual','Prototipo navegable','Animaciones e interacciones','Versión para celular'],['Concept and visual direction','Clickable prototype','Animations and interactions','Mobile version']],[],['¿Te gusta este sitio? Lo diseñé yo.','Like this site? I designed it.']]
+];
+const VIDS = [
+ ['belleza','Relax Home Spa','img/spa-dia.jpg','vid/spa-dia.mp4'],
+ ['empresas','ARUS','img/arus-wifi.jpg','vid/arus-wifi.mp4'],
+ ['lifestyle','own','img/santa-elena.jpg','vid/santa-elena.mp4'],
+ ['eventos','ARUS','img/navi-arus.jpg','vid/navi-arus.mp4'],
+ ['belleza','Relax Home Spa','img/spa-hidratacion.jpg','vid/spa-hidratacion.mp4'],
+ ['empresas','ARUS','img/arus-tegusta.jpg','vid/arus-tegusta.mp4'],
+ ['lifestyle','own','img/domingo.jpg','vid/domingo.mp4'],
+ ['eventos','ARUS','img/velas-arus.jpg','vid/velas-arus.mp4'],
+ ['belleza','Relax Home Spa','img/spa-papa.jpg','vid/spa-papa.mp4'],
+ ['empresas','ARUS','img/arus-crecer.jpg','vid/arus-crecer.mp4'],
+ ['lifestyle','own','img/abuelita.jpg','vid/abuelita.mp4'],
+ ['eventos','Jorjos','img/jorjos.jpg','vid/jorjos.mp4'],
+ ['belleza','Relax Home Spa','img/spa-pov.jpg','vid/spa-pov.mp4'],
+ ['empresas','ARUS','img/arus-distancia.jpg','vid/arus-distancia.mp4'],
+ ['lifestyle','Bricks','img/guia-bricks.jpg','vid/guia-bricks.mp4'],
+ ['belleza','Relax Home Spa','img/spa-cabina.jpg','vid/spa-cabina.mp4'],
+ ['lifestyle','own','img/restaurante.jpg','vid/restaurante.mp4'],
+ ['belleza','Relax Home Spa','img/spa-aceite.jpg','vid/spa-aceite.mp4']
+];
+const TABS = [['todo','Todo','All'],['belleza','Belleza','Beauty'],['lifestyle','Lifestyle','Lifestyle'],['empresas','Empresas','Companies'],['eventos','Eventos','Events']];
+const PETS = [
+ ['Pluto','img/pluto-1.jpg'],['Molly','img/molly.jpg'],['Tabaco','img/tabaco.jpg'],
+ ['Limón','img/limon.jpg'],['Zeus','img/zeus.jpg'],['Ilonka','img/ilonka.jpg']
+];
+const COLS = ['#EC278B','#B7E52C','#FFE58A','#141414','#ffffff','#7fd3ff'];
+function makeSparks() {
+  const out = [];
+  for (let i = 0; i < 26; i++) {
+    const a = Math.random() * Math.PI * 2, d = 50 + Math.random() * 80;
+    out.push({ c: COLS[i % COLS.length], dx: Math.round(Math.cos(a) * d) + 'px', dy: Math.round(Math.sin(a) * d) + 'px', r: Math.round(Math.random() * 540) + 'deg' });
+  }
+  return out;
+}
+
+
 const PHONE='573001251442';
 const WA={es:'Hola Lorelay, vi tu portafolio y quiero hablar de un proyecto para mi marca.',en:"Hi Lorelay! I saw your portfolio and I'd love to talk about a project for my brand."};
-const CATS=[['all','Todo','All'],['belleza','Belleza','Beauty'],['lifestyle','Lifestyle','Lifestyle'],['empresas','Empresas','Companies'],['eventos','Eventos','Events']];
-const SPA='Relax Home Spa';
-const W=[
-['spa-dia','belleza',SPA,'Día de spa en primera persona','Spa day, first person','UGC viviendo el servicio completo, desde la llegada hasta el final.','UGC living the full service, from arrival to the end.'],
-['arus-wifi','empresas','ARUS','Reto Wi-Fi 7 con el equipo','Wi-Fi 7 team challenge','Contenido interno con dinámicas del equipo para explicar un producto tecnológico.','Internal content using team games to explain a tech product.'],
-['santa-elena','lifestyle','Ideas propias','Santa Elena, Medellín','Santa Elena, Medellín','Planes al aire libre en las montañas de Medellín.','Outdoor plans in the mountains around Medellín.'],
-['navi-arus','eventos','ARUS','NaviARUS, fiesta de fin de año','NaviARUS year-end party','Cubrimiento del evento de Navidad de la empresa.','Coverage of the company Christmas event.'],
-['spa-hidratacion','belleza',SPA,'Hidratación facial','Facial hydration','Reel de servicio con un gancho de pantalla de celular.','Service reel with a phone-screen hook.'],
-['arus-tegusta','empresas','ARUS','Vacante: trabaja en ARUS','Hiring reel','Video de reclutamiento con transición dentro de un celular.','Recruiting video with an in-phone transition.'],
-['domingo','lifestyle','Ideas propias','Domingo con los perros','Sunday with the dogs','Contenido del día a día, natural y sin guion.','Everyday, natural, unscripted content.'],
-['velas-arus','eventos','ARUS','Noche de velitas, 7 de diciembre','Candle night, December 7','Pieza de temporada para las redes de la marca.','Seasonal piece for the brand’s social media.'],
-['spa-papa','belleza',SPA,'Día del padre','Father’s Day','Promoción de masaje para regalar a papá.','Massage promo as a gift for dad.'],
-['arus-crecer','empresas','ARUS','¿Buscas un lugar donde crecer?','Looking for a place to grow?','Employer branding con un plano cenital y texto animado.','Employer branding with a top-down shot and animated text.'],
-['abuelita','lifestyle','Ideas propias','Personaje: la abuelita','Character sketch: grandma','Humor y personajes, uno de mis formatos favoritos.','Humor and characters, one of my favorite formats.'],
-['jorjos','eventos','Ideas propias','Jorjos party','Jorjos party','Fiesta en Medellín grabada desde adentro.','A Medellín party filmed from the inside.'],
-['spa-pov','belleza',SPA,'POV: después del día de pierna','POV: after leg day','Formato POV de TikTok para conectar con gente que entrena.','TikTok POV format to reach people who work out.'],
-['arus-distancia','empresas','ARUS','La distancia ya no es una barrera','Distance is no longer a barrier','Video para el sector salud sobre soluciones tecnológicas.','Healthcare video about tech solutions.'],
-['guia-bricks','lifestyle','Bricks','Guía turística por un día','Tour guide for a day','Recorrido por Medellín guiando a un grupo.','Guiding a group around Medellín.'],
-['spa-cabina','belleza',SPA,'Recorrido por la cabina','Treatment room tour','Video de ambiente para mostrar el espacio.','Mood video to show the space.'],
-['restaurante','lifestyle','Ideas propias','Un plan para comer en Medellín','A food spot in Medellín','Historias de lugares para salir a comer.','Stories about places to eat out.'],
-['spa-aceite','belleza',SPA,'Masaje relajante','Relaxing massage','Planos cerrados con sonido ASMR.','Close-ups with ASMR sound.']
-];
-const R=document.documentElement;
 const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
-let lang='es',cat='all',z=10,list=[],cur=0;
-const mobile=()=>matchMedia('(max-width:760px)').matches;
-function setLang(l){lang=l;R.dataset.lang=l;R.lang=l;q('#l-es').setAttribute('aria-pressed',l==='es');q('#l-en').setAttribute('aria-pressed',l==='en');qa('.wa').forEach(a=>a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(WA[l]));const pw=q('#petwa');if(pw)pw.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(l==='es'?'Hola Lore, te mando la foto de mi mascota para tu carrusel. Se llama: ':'Hi Lore! Here is a photo of my pet for your carousel. Its name is: ');try{localStorage.setItem('ld-lang',l)}catch(e){}renderTabs();renderGrid();if(typeof renderSvc==='function')renderSvc();tick()}
+const R=q('#R');let lang='es',tab='todo',open=-1,pet=0;
+const MED=`<div style="width: 100%; background: #FFE58A; color: #141414; border-radius: 28px; padding: 40px; transform: rotate(2deg); box-sizing: border-box; animation: slide .5s cubic-bezier(.2,.8,.2,1) backwards">
+<div style="font-family: 'Gochi Hand', cursive; font-size: 30px"><span class="es">cotización</span><span class="en">custom quote</span></div>
+<div style="font-family: Anton, sans-serif; font-size: 84px; line-height: 1"><span class="es">A TU MEDIDA</span><span class="en">MADE FOR YOU</span></div>
+<p style="margin: 14px 0 26px; font-size: 17px; line-height: 1.5; font-weight: 600"><span class="es">El precio depende de la duración, el formato y el uso del contenido. Cuéntame tu idea y te envío una propuesta.</span><span class="en">Pricing depends on length, format and how the content will be used. Tell me your idea and I'll send you a proposal.</span></p>
+<div style="position: relative">
+<a href="#" target="_blank" rel="noopener" class="bt wa spk" style="display: block; text-align: center; background: #141414; color: #fff; padding: 18px; border-radius: 999px; font-weight: 700; text-decoration: none"><span class="es">Cotizar por WhatsApp</span><span class="en">Get a quote on WhatsApp</span></a>
+</div>
+</div>`;
+function renderTabs(){const L=lang==='es'?1:2;q('#tabs').innerHTML=TABS.map(t=>`<button type="button" class="tab${t[0]===tab?' on':''}" data-t="${t[0]}">${t[L]}</button>`).join('');
+ qa('#tabs .tab').forEach(b=>{const go=()=>{if(tab!==b.dataset.t){tab=b.dataset.t;renderTabs();renderVids()}};b.onclick=go;b.onmouseenter=go})}
+function renderVids(){const L=lang==='es'?0:1;const arr=tab==='todo'?[0,1,2,3,7].map(i=>VIDS[i]):VIDS.filter(v=>v[0]===tab);
+ q('#vrow').innerHTML=arr.map((v,i)=>`<div class="vc vcard"><div style="animation:vin .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:${i*.07}s"><video src="${v[3]}" poster="${v[2]}" controls playsinline preload="none"></video><div class="bd"><span>${v[1]==='own'?(L?'Original content':'Contenido propio'):v[1]}</span></div></div></div>`).join('')}
+function renderSvcList(){const L=lang==='es'?0:1;q('#svl').innerHTML=SVCS.map((v,i)=>`<div class="svi${i===open?' on':''}" data-i="${i}" tabindex="0">${v[0][L]}<span>→</span></div>`).join('');
+ qa('.svi').forEach(el=>{const i=+el.dataset.i;el.onmouseenter=()=>setOpen(i);el.onclick=()=>setOpen(i);el.onfocus=()=>setOpen(i)})}
+let swap=0;
+function renderPanel(){const p=q('#svpanel');const L=lang==='es'?0:1;
+ if(open<0){p.innerHTML=MED;bindWa();bindSparks();return}
+ const S=SVCS[open];swap++;const rot=swap%2?'1deg':'-1deg';
+ const ex=S[3].map((id,i)=>id?`<img src="${id}" alt="" loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;animation:vin .4s backwards;animation-delay:${.1+i*.06}s">`:`<div style="aspect-ratio:3/4;border-radius:10px;border:2px dashed #E3B8CF;display:grid;place-items:center;font-size:11px;font-weight:700;color:#C81A72">${L?'soon':'pronto'}</div>`).join('');
+ p.innerHTML=`<div style="width:100%;background:#fff;color:#141414;border-radius:20px;overflow:hidden;box-shadow:0 26px 56px rgba(0,0,0,.3);transform:rotate(${rot});animation:slide .6s cubic-bezier(.16,1,.3,1) backwards">
+ <div style="display:flex;gap:8px;align-items:center;height:40px;padding:0 16px;background:#F2F2F2;position:relative"><i style="width:12px;height:12px;border-radius:50%;background:#FF5F57"></i><i style="width:12px;height:12px;border-radius:50%;background:#FEBC2E"></i><i style="width:12px;height:12px;border-radius:50%;background:#28C840"></i><b style="position:absolute;left:0;right:0;text-align:center;font-size:13px">${S[0][L]}</b></div>
+ <div style="padding:24px 26px 26px"><div style="font-family:Anton,sans-serif;font-size:40px;line-height:1;color:#EC278B;margin-bottom:10px">${S[0][L]}</div>
+ <p style="margin:0 0 16px;font-size:16px;line-height:1.5;font-weight:500">${S[1][L]}</p>
+ <div style="font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:6px">${L?'INCLUDES':'INCLUYE'}</div>
+ <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;margin-bottom:18px">${S[2][L].map(t=>`<div style="font-size:14.5px;font-weight:500">✓ ${t}</div>`).join('')}</div>
+ ${S[3].length?`<div style="font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:8px">${L?'EXAMPLES':'EJEMPLOS'}</div><div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">${ex}</div>`:''}
+ <div style="margin-top:10px;font-size:13px;color:#555;font-weight:500">${S[4][L]}</div>
+ <a href="https://wa.me/${PHONE}?text=${encodeURIComponent((L?'Hi Lorelay! I would like a quote for: ':'Hola Lorelay, quiero cotizar: ')+S[0][L])}" target="_blank" rel="noopener" class="bt spk" style="display:inline-block;margin-top:14px;background:#141414;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none">${L?'Get a quote':'Cotizar'}</a></div></div>`;bindSparks()}
+function setOpen(i){if(open===i)return;open=i;qa('.svi').forEach(el=>el.classList.toggle('on',+el.dataset.i===i));renderPanel()}
+q('#svwrap').addEventListener('mouseleave',()=>{if(matchMedia('(hover:hover)').matches&&open>=0){open=-1;qa('.svi').forEach(el=>el.classList.remove('on'));renderPanel()}});
+function bindWa(){qa('.wa').forEach(a=>a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(WA[lang]))}
+const COLS2=['#EC278B','#B7E52C','#FFE58A','#141414','#ffffff','#7fd3ff'];let lastC=0;
+function burst(el){const n=performance.now();if(n-lastC<500)return;lastC=n;const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+ for(let i=0;i<26;i++){const d=document.createElement('span');d.className='chispa';const a=Math.random()*Math.PI*2,dist=60+Math.random()*90;
+ d.style.cssText=`left:${cx}px;top:${cy}px;background:${COLS2[i%COLS2.length]};--dx:${Math.cos(a)*dist}px;--dy:${Math.sin(a)*dist}px;--r:${Math.random()*540}deg`;document.body.appendChild(d);setTimeout(()=>d.remove(),1000)}}
+function bindSparks(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;qa('.spk').forEach(el=>{if(!el._s){el._s=1;el.addEventListener('pointerenter',()=>burst(el))}})}
+function setLang(l){lang=l;R.className='L-'+l;document.documentElement.className='L-'+l;document.documentElement.lang=l;q('#l-es').classList.toggle('on',l==='es');q('#l-en').classList.toggle('on',l==='en');
+ q('#l-es').setAttribute('aria-pressed',l==='es');q('#l-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('ld-lang',l)}catch(e){}
+ renderTabs();renderVids();renderSvcList();renderPanel();bindWa()}
 q('#l-es').onclick=()=>setLang('es');q('#l-en').onclick=()=>setLang('en');
-function tick(){return;const d=new Date();q('#clock').textContent=d.toLocaleDateString(lang==='es'?'es-CO':'en-US',{weekday:'short',day:'numeric',month:'short'})+'  '+d.toLocaleTimeString(lang==='es'?'es-CO':'en-US',{hour:'numeric',minute:'2-digit'})}
-setInterval(tick,30000);
-const cl=c=>c==='Ideas propias'&&lang==='en'?'Personal project':c;
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function renderTabs(){q('#tabs').innerHTML=CATS.map(c=>`<button class="tab" data-c="${c[0]}" aria-pressed="${c[0]===cat}">${lang==='es'?c[1]:c[2]}</button>`).join('')}
-function renderGrid(){list=W.filter(w=>cat==='all'||w[1]===cat);q('#grid').innerHTML=list.map((w,i)=>`<button class="cv" data-i="${i}"><img src="img/${w[0]}.jpg" alt="${esc(lang==='es'?w[3]:w[4])}" loading="lazy"><i class="pl" aria-hidden="true"></i><span>${esc(cl(w[2]))}</span></button>`).join('')}
-q('#tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;cat=b.dataset.c;renderTabs();renderGrid()};
-q('#grid').onclick=e=>{const b=e.target.closest('.cv');if(b)openLook(+b.dataset.i)};
-function openLook(i){cur=(i+list.length)%list.length;const w=list[cur];const v=q('#lkimg');v.pause();v.poster='img/'+w[0]+'.jpg';v.src='vid/'+w[0]+'.mp4';v.setAttribute('aria-label',lang==='es'?w[3]:w[4]);try{const pr=v.play();if(pr)pr.catch(()=>{})}catch(e){}q('#lkcli').textContent=cl(w[2]);q('#lkt').textContent=lang==='es'?w[3]:w[4];q('#lkd').textContent=lang==='es'?w[5]:w[6];q('#look').classList.add('open');q('#lkx').focus()}
-const closeLook=()=>{const v=q('#lkimg');v.pause();q('#look').classList.remove('open')};
-q('#lkx').onclick=closeLook;q('#lkp').onclick=()=>openLook(cur-1);q('#lkn').onclick=()=>openLook(cur+1);
-q('#look').onclick=e=>{if(e.target.id==='look')closeLook()};
-document.addEventListener('keydown',e=>{if(!q('#look').classList.contains('open'))return;if(e.key==='Escape')closeLook();if(e.key==='ArrowLeft')openLook(cur-1);if(e.key==='ArrowRight')openLook(cur+1)});
-const ORD=['services','photos','fotos','stats','rates','booth','contact'];
-function place(id){const w=q('#w-'+id),vw=innerWidth,vh=innerHeight;const ww=Math.min(w.offsetWidth||600,vw-24);let l,t;if(id==='about'){l=16;t=60;w.style.width=Math.min(vw-32,Math.max(560,vw/2-16))+'px';w.style.height=(vh-t-100)+'px'}else{const i=Math.max(0,ORD.indexOf(id));l=Math.max(12,vw-ww-126-i*22);t=70+i*24}w.style.left=l+'px';w.style.top=t+'px';w.style.maxHeight=(vh-t-100)+'px'}
-function openWin(id){if(mobile())qa('.win.open').forEach(x=>x.classList.remove('open'));const w=q('#w-'+id);const was=w.classList.contains('open');w.classList.add('open');if(!was&&!mobile())place(id);w.style.zIndex=++z;if(mobile())w.querySelector('.back').focus()}
-addEventListener('resize',()=>{const a=q('#w-about');if(!mobile()&&a.classList.contains('open'))place('about')});
-document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openWin(o.dataset.open);return}const c=e.target.closest('[data-close]');if(c)c.closest('.win').classList.remove('open')});
-qa('.win').forEach(w=>{w.addEventListener('pointerdown',()=>{w.style.zIndex=++z});const t=w.querySelector('.tb');t.addEventListener('pointerdown',e=>{if(mobile()||e.target.closest('button'))return;const sx=e.clientX-w.offsetLeft,sy=e.clientY-w.offsetTop;t.setPointerCapture(e.pointerId);t.style.cursor='grabbing';const mv=ev=>{w.style.left=Math.max(-w.offsetWidth+80,Math.min(innerWidth-80,ev.clientX-sx))+'px';w.style.top=Math.max(34,Math.min(innerHeight-60,ev.clientY-sy))+'px'};const up=()=>{t.removeEventListener('pointermove',mv);t.removeEventListener('pointerup',up);t.style.cursor=''};t.addEventListener('pointermove',mv);t.addEventListener('pointerup',up)})});
-q('#copy').onclick=async()=>{const b=q('#copy');try{await navigator.clipboard.writeText('lorelaydice@gmail.com');b.innerHTML=lang==='es'?'Copiado':'Copied'}catch(e){b.innerHTML=lang==='es'?'Cópialo arriba':'Copy it above'}setTimeout(()=>b.innerHTML='<span class="es">Copiar</span><span class="en">Copy</span>',2000)};
-/* Pluto */
-{const pet=q('#pet'),W2=132;let x=Math.max(20,innerWidth*.62),tx=x,mode='idle',until=performance.now()+1500,hover=false,last=performance.now(),ac=null,lastBark=0;
-const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const maxX=()=>{const pc=document.getElementById('pc');if(pc&&!mobile()){const r=pc.getBoundingClientRect();if(r.width)return Math.max(10,r.left-W2-16)}return Math.max(10,innerWidth-W2-10)};
-const setMode=m=>{mode=m;pet.classList.toggle('walk',m==='walk');pet.classList.toggle('sleep',m==='sleep')};
-const rnd=(a,b)=>a+Math.random()*(b-a);
-function decide(now){if(rm){setMode('sleep');until=now+1e9;return}const r=Math.random();if(mode==='walk'&&r<.35){setMode('sleep');until=now+rnd(7000,14000)}else if(mode==='walk'){setMode('idle');until=now+rnd(1200,3200)}else{tx=rnd(10,maxX());setMode('walk');pet.classList.toggle('left',tx<x)}}
-function frame(now){const dt=Math.min(60,now-last);last=now;if(!hover){if(mode==='walk'){const d=tx-x,st=.075*dt;if(Math.abs(d)<=st){x=tx;decide(now)}else x+=Math.sign(d)*st}else if(now>until)decide(now)}x=Math.min(x,maxX());pet.style.transform='translateX('+x+'px)';requestAnimationFrame(frame)}
-pet.addEventListener('pointerenter',e=>{hover=true;if(mode==='sleep'||mode==='walk')setMode('idle');const r=pet.getBoundingClientRect();pet.classList.toggle('left',e.clientX<r.left+r.width/2);pet.classList.add('happy');});
-pet.addEventListener('pointerleave',()=>{hover=false;setTimeout(()=>{if(!hover)pet.classList.remove('happy')},1400);until=performance.now()+1600});
-requestAnimationFrame(frame)}
-/* chispas */
-{const b=q('.dock a.wa');let lastC=0;const cols=['#EC278B','#B7E52C','#FFE58A','#141414','#ffffff','#7fd3ff'];
-if(b&&!matchMedia('(prefers-reduced-motion:reduce)').matches)b.addEventListener('pointerenter',()=>{const n=performance.now();if(n-lastC<500)return;lastC=n;const r=b.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;for(let i=0;i<26;i++){const d=document.createElement('span');d.className='chispa';const a=Math.random()*Math.PI*2,v=50+Math.random()*90;d.style.left=cx+'px';d.style.top=cy+'px';d.style.background=cols[i%cols.length];if(i%3===0)d.style.borderRadius='50%';if(i%4===1){d.style.width='5px';d.style.height='12px'}d.style.setProperty('--dx',Math.cos(a)*v+'px');d.style.setProperty('--dy',Math.sin(a)*v-30+'px');d.style.setProperty('--r',(Math.random()*720-360)+'deg');document.body.appendChild(d);setTimeout(()=>d.remove(),950)}})}
+// pets
+q('#ptrack').innerHTML=PETS.map((p,i)=>`<div class="${i?'':'on'}"><img src="${p[1]}" alt="${p[0]}" loading="lazy"></div>`).join('');
+q('#pdots').innerHTML=PETS.map((p,i)=>`<span class="pdot${i?'':' on'}"></span>`).join('');
+setInterval(()=>{pet=(pet+1)%PETS.length;q('#ptrack').style.transform=`translateX(-${pet*100}%)`;qa('#ptrack>div').forEach((d,i)=>d.classList.toggle('on',i===pet));qa('.pdot').forEach((d,i)=>d.classList.toggle('on',i===pet));q('#pname').textContent=PETS[pet][0]},3200);
+// mobile icon grid
+q('.mgrid').innerHTML=qa('#stage nav .st').map(a=>a.outerHTML).join('');
+// hero scale + parallax
+function fit(){const w=innerWidth,s=Math.min(1,w/1440);q('#stage').style.setProperty('--s',s);q('#top').style.height=w>760?Math.round(780*s+50*(1-s))+'px':''}
+fit();addEventListener('resize',fit);
+{let raf=0,mx=0,my=0;const far=q('#far'),near=q('#near');q('#top').addEventListener('mousemove',e=>{const r=e.currentTarget.getBoundingClientRect();mx=((e.clientX-r.left)/r.width-.5)*2;my=((e.clientY-r.top)/r.height-.5)*2;
+ if(raf)return;raf=requestAnimationFrame(()=>{raf=0;far.style.transform=`translate(${mx*-14}px,${my*-10}px)`;near.style.transform=`translate(${mx*24}px,${my*16}px)`})})}
+// intro video
+{const hv=q('#hv'),v=q('#hvv');const close=()=>{v.pause();hv.classList.remove('open')};q('#phb').onclick=e=>{e.preventDefault();hv.classList.add('open');try{const p=v.play();if(p)p.catch(()=>{})}catch(err){}q('#hvx').focus()};
+ q('#hvx').onclick=close;hv.onclick=e=>{if(e.target===hv)close()};addEventListener('keydown',e=>{if(e.key==='Escape'&&hv.classList.contains('open'))close()})}
+// smooth wheel (desktop)
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let target=scrollY,cur=scrollY,run=false;
+ const step=()=>{cur+=(target-cur)*.09;if(Math.abs(target-cur)<.5){cur=target;run=false}scrollTo(0,cur);if(run)requestAnimationFrame(step)};
+ addEventListener('wheel',e=>{if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||q('#hv').classList.contains('open'))return;e.preventDefault();if(!run){target=cur=scrollY}
+ const max=document.documentElement.scrollHeight-innerHeight;target=Math.max(0,Math.min(max,target+e.deltaY));if(!run){run=true;requestAnimationFrame(step)}},{passive:false});
+ qa('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{run=false}))}
+let saved='es';try{saved=localStorage.getItem('ld-lang')||'es'}catch(e){}
+setLang(saved==='en'?'en':'es');bindSparks();
 
-/* Servicios */
-const SV=[
-{id:'ugc',c:'#EC278B',es:'Contenido UGC',en:'UGC content',
- des:'Videos y fotos naturales, grabados como los haría una clienta real, para anuncios, redes y tu página web.',den:'Natural videos and photos, shot the way a real customer would, for ads, social media and your website.',
- inc:['Guion y hooks','Grabación y edición vertical','Versiones para anuncios','En español o en inglés'],ien:['Script and hooks','Vertical filming and editing','Ad-ready versions','In Spanish or English'],
- ex:['spa-dia','arus-wifi','spa-hidratacion'],exs:'Relax Home Spa y ARUS',exe:'Relax Home Spa and ARUS',open:'photos'},
-{id:'int',c:'#B7E52C',es:'Diseño interactivo',en:'Interactive design',
- des:'Experiencias web que la gente quiere explorar: portafolios, landing pages y micrositios con animaciones e interacción.',den:'Web experiences people want to explore: portfolios, landing pages and microsites with animation and interaction.',
- inc:['Concepto y dirección visual','Prototipo navegable','Animaciones e interacciones','Versión para celular'],ien:['Concept and visual direction','Clickable prototype','Animations and interactions','Mobile version'],
- meta:'¿Te gusta este sitio? Lo diseñé yo: el escritorio, las ventanas, el carrusel de mascotas y Pluto.',men:'Like this site? I designed it: the desktop, the windows, the pet carousel and Pluto.'},
-{id:'ux',c:'#7fd3ff',es:'Diseño UX/UI',en:'UX/UI design',
- des:'Interfaces claras y bonitas para apps y páginas web, pensadas en cómo las usa la gente.',den:'Clear, beautiful interfaces for apps and websites, designed around how people actually use them.',
- inc:['Investigación y flujos de usuario','Wireframes','Diseño visual de pantallas','Sistema de componentes'],ien:['User research and flows','Wireframes','Visual screen design','Component system']},
-{id:'mkt',c:'#FFE58A',es:'Estrategia de marketing',en:'Marketing strategy',
- des:'Un plan para que tu marca sepa qué decir, dónde decirlo y a quién.',den:'A plan so your brand knows what to say, where to say it and who to say it to.',
- inc:['Análisis de marca y competencia','Pilares de contenido','Calendario y formatos','Métricas para medir'],ien:['Brand and competitor analysis','Content pillars','Calendar and formats','Metrics to track']},
-{id:'redes',c:'#EC278B',es:'Manejo de redes sociales',en:'Social media management',
- des:'Me encargo de tus cuentas: planeo, creo, publico y reviso qué está funcionando.',den:'I take care of your accounts: I plan, create, post and review what is working.',
- inc:['Calendario mensual','Reels, historias y posts','Publicación','Informe mensual'],ien:['Monthly calendar','Reels, stories and posts','Posting','Monthly report'],
- ex:['spa-cabina','spa-papa','spa-aceite'],exs:'Manejo las redes de Relax Home Spa: producciones, formatos para TikTok y contenido UGC.',exe:'I manage Relax Home Spa’s social media: productions, TikTok formats and UGC.'},
-{id:'foto',c:'#B7E52C',es:'Fotografía de eventos',en:'Event photography',
- des:'Cubro tu evento con fotos y videos listos para publicar en redes.',den:'I cover your event with photos and videos ready to post on social media.',
- inc:['Cubrimiento fotográfico','Videos cortos para historias','Edición','Entrega digital'],ien:['Photo coverage','Short videos for stories','Editing','Digital delivery'],
- ex:['navi-arus','velas-arus'],exs:'Eventos de fin de año de ARUS',exe:'ARUS year-end events',open:'photos'},
-{id:'piezas',c:'#141414',es:'Diseño de piezas gráficas',en:'Graphic design',
- des:'Piezas para redes y para imprimir con la identidad de tu marca.',den:'Social media and print pieces that follow your brand identity.',
- inc:['Posts y carruseles','Portadas e historias','Flyers e impresos','Adaptación a todos los formatos'],ien:['Posts and carousels','Covers and stories','Flyers and print','Every format and size'],
- ex:['concordia-etiqueta','concordia-bolsa'],sq:1,exs:'Café Concordia: etiqueta y empaque para un café de origen colombiano, cultivado por mujeres cabeza de familia.',exe:'Café Concordia: label and packaging for a Colombian single-origin coffee grown by women heads of household.'}
-];
-let svc='ugc';
-function renderSvc(){const es=lang==='es';q('#svl').innerHTML=SV.map(v=>`<button data-s="${v.id}" aria-pressed="${v.id===svc}"><span class="sw" style="background:${v.c}"></span>${es?v.es:v.en}</button>`).join('');
-const v=SV.find(x=>x.id===svc),msg=es?`Hola Lorelay, vi tu portafolio y quiero cotizar: ${v.es}.`:`Hi Lorelay! I saw your portfolio and I'd like a quote for: ${v.en}.`;
-q('#svd').innerHTML=`<h3>${(es?v.es:v.en).toUpperCase()}</h3><p class="lead">${es?v.des:v.den}</p>${v.meta?`<div class="meta">${es?v.meta:v.men}</div>`:''}<h4>${es?'Incluye':'Includes'}</h4><ul>${(es?v.inc:v.ien).map(i=>`<li>${i}</li>`).join('')}</ul>${v.ex?`<h4>${es?'Ejemplos':'Examples'}</h4><div class="ex${v.sq?' sq':''}">${v.ex.map(e=>`<img src="img/${e}.jpg" alt="" loading="lazy">`).join('')}</div><p class="exn">${es?v.exs:v.exe}${v.open?` · <a href="#" data-open="${v.open}">${es?'ver más':'see more'}</a>`:''}</p>`:''}<div class="row"><a class="btn" href="https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">${es?'Cotizar por WhatsApp':'Get a quote on WhatsApp'}</a></div>`}
-q('#svl').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;svc=b.dataset.s;renderSvc();q('#svd').scrollTop=0};
-/* Mascotas */
-const PETS=[{f:'pluto-1',n:'Pluto'},{f:'molly',n:'Molly'},{f:'tabaco',n:'Tabaco'},{f:'limon',n:'Limón'},{f:'pluto-2',n:'Pluto'},{f:'zeus',n:'Zeus'},{f:'ilonka',n:'Ilonka'}];
-{const pc=q('#pc');pc.insertAdjacentHTML('afterbegin',PETS.map((p,i)=>`<img src="img/${p.f}.jpg" alt="${p.n}"${i?'':' class="on"'}>`).join(''));
-q('#pgrid').innerHTML=PETS.map(p=>`<figure><img src="img/${p.f}.jpg" alt="${p.n}" loading="lazy"><figcaption>${p.n}</figcaption></figure>`).join('');
-let pi=0;const ims=pc.querySelectorAll('img');if(ims.length>1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{ims[pi].classList.remove('on');pi=(pi+1)%ims.length;ims[pi].classList.add('on');q('#pcn').textContent=PETS[pi].n},5500)}
-/* carrusel en la esquina, debajo de Contacto */
-{const al=()=>{const pc=q('#pc');if(mobile()){pc.removeAttribute('style');return}const c=q('.icons [data-open=contact]').getBoundingClientRect();const sz=Math.max(110,Math.min(170,innerHeight-c.bottom-44));pc.style.width=pc.style.height=sz+'px';pc.style.top='auto';pc.style.bottom='30px';pc.style.right='30px'};al();addEventListener('resize',al);document.fonts&&document.fonts.ready.then(al)}
-/* video de presentación */
-{const hv=q('#hv'),v=q('#hvv');const close=()=>{v.pause();hv.classList.remove('open')};
-q('#phb').onclick=()=>{hv.classList.add('open');try{const p=v.play();if(p)p.catch(()=>{})}catch(e){}q('#hvx').focus()};
-q('#hvx').onclick=close;hv.onclick=e=>{if(e.target===hv)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hv.classList.contains('open'))close()})}
-/* boot */
-let start='es';try{start=localStorage.getItem('ld-lang')||((navigator.language||'es').toLowerCase().startsWith('es')?'es':'en')}catch(e){start=(navigator.language||'es').toLowerCase().startsWith('es')?'es':'en'}
-setLang(start);
-if(!mobile()){openWin('about')}
-addEventListener('resize',()=>{if(mobile())return;qa('.win.open').forEach(w=>{if(w.offsetLeft>innerWidth-80)place(w.id.slice(2))})});
-}
 </script>
 </body>
 </html>
