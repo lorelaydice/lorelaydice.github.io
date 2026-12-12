@@ -231,7 +231,7 @@ footer>div:last-child>div{flex-wrap:wrap;justify-content:center}
 </div>
 <div class="says3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px">
 <div class="vc rv"><div style="position: relative"><video src="vid/guia-bricks.mp4" poster="img/bricks-3partes.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Collab · Bricks</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Tour guide for a day</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Guiding a group around Medellín with Bricks.</div></div></div>
-<div class="vc rv"><div style="position: relative"><video src="vid/santa-elena.mp4" poster="img/santa-elena.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Day trip</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Santa Elena, Medellín</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Outdoor plans in the mountains above the city.</div></div></div>
+<div class="vc rv"><div style="position: relative"><video src="vid/santa-elena.mp4" poster="img/santa-elena-banca.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Day trip</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">Santa Elena, Medellín</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Outdoor plans in the mountains above the city.</div></div></div>
 <div class="vc rv"><div style="position: relative"><video src="vid/restaurante.mp4" poster="img/restaurante.jpg" controls playsinline preload="none" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 18px; background: #000; display: block"></video><span style="position: absolute; left: 12px; top: 12px; background: #CE1126; padding: 6px 12px; border-radius: 999px; font-weight: 800; font-size: 13px">Food</span></div><div style="background: #fff; color: #12298C; border-radius: 14px; padding: 12px 14px; margin-top: 10px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 20px">A food spot in Medellín</div><div style="font-size: 13.5px; font-weight: 600; margin-top: 2px">Where locals actually go to eat.</div></div></div>
 </div>
 </div>
@@ -365,7 +365,8 @@ const VIDS = [
  ['lifestyle','Bricks','img/guia-bricks.jpg','vid/guia-bricks.mp4'],
  ['belleza','Relax Home Spa','img/spa-cabina.jpg','vid/spa-cabina.mp4'],
  ['lifestyle','own','img/restaurante.jpg','vid/restaurante.mp4'],
- ['belleza','Relax Home Spa','img/spa-aceite.jpg','vid/spa-aceite.mp4']
+ ['belleza','Relax Home Spa','img/spa-aceite.jpg','vid/spa-aceite.mp4'],
+ ['lifestyle','Vibras Café','img/vibras-cafe.jpg','vid/vibras-cafe.mp4']
 ];
 const TABS = [['todo','Todo','All'],['belleza','Belleza','Beauty'],['lifestyle','Lifestyle','Lifestyle'],['empresas','Empresas','Companies'],['eventos','Eventos','Events']];
 const PETS = [
@@ -397,7 +398,7 @@ const MED=`<div style="width: 100%; background: #FFE58A; color: #141414; border-
 </div>`;
 function renderTabs(){const L=lang==='es'?1:2;q('#tabs').innerHTML=TABS.map(t=>`<button type="button" class="tab${t[0]===tab?' on':''}" data-t="${t[0]}">${t[L]}</button>`).join('');
  qa('#tabs .tab').forEach(b=>{const go=()=>{if(tab!==b.dataset.t){tab=b.dataset.t;renderTabs();renderVids()}};b.onclick=go;b.onmouseenter=go})}
-function renderVids(){const L=lang==='es'?0:1;const arr=tab==='todo'?[0,1,2,3,7].map(i=>VIDS[i]):VIDS.filter(v=>v[0]===tab);
+function renderVids(){const L=lang==='es'?0:1;const arr=tab==='todo'?[0,1,18,3,7].map(i=>VIDS[i]):VIDS.filter(v=>v[0]===tab);
  q('#vrow').innerHTML=arr.map((v,i)=>`<div class="vc vcard"><div style="animation:vin .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:${i*.07}s"><video src="${v[3]}" poster="${v[2]}" controls playsinline preload="none"></video><div class="bd"><span>${v[1]==='own'?(L?'Original content':'Contenido propio'):v[1]}</span></div></div></div>`).join('')}
 function renderSvcList(){const L=lang==='es'?0:1;q('#svl').innerHTML=SVCS.map((v,i)=>`<div class="svi${i===open?' on':''}" data-i="${i}" tabindex="0">${v[0][L]}<span>→</span></div>`).join('');
  qa('.svi').forEach(el=>{const i=+el.dataset.i;el.onmouseenter=()=>setOpen(i);el.onclick=()=>setOpen(i);el.onfocus=()=>setOpen(i)})}
