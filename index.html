@@ -55,6 +55,7 @@ a{color:#141414}a:hover{color:#C81A72}
 @keyframes ttl{from{clip-path:inset(0 0 100% 0);transform:translateY(50px) skewY(3deg)}to{clip-path:inset(-25% 0 -15% 0);transform:none}}
 @supports (animation-timeline: view()){
 .rv{animation:rvUp cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 15% cover 28%}
+.rw{animation:rvWin ease-in-out both;animation-timeline:view();animation-range:entry 0% exit 100%}
 .ttl{animation:ttl cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 20% cover 32%}
 .pbar{animation:grow linear both;animation-timeline:scroll(root)}
 .hout{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:0 760px}
