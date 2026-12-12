@@ -56,7 +56,6 @@ a{color:#141414}a:hover{color:#C81A72}
 @supports (animation-timeline: view()){
 .rv{animation:rvUp cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 15% cover 28%}
 .ttl{animation:ttl cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 20% cover 32%}
-.rw{animation:rvWin ease-in-out both;animation-timeline:view();animation-range:entry 0% exit 100%}
 .pbar{animation:grow linear both;animation-timeline:scroll(root)}
 .hout{animation:heroOut linear both;animation-timeline:scroll(root);animation-range:0 760px}
 }
@@ -441,13 +440,6 @@ fit();addEventListener('resize',fit);
 // intro video
 {const hv=q('#hv'),v=q('#hvv');const close=()=>{v.pause();hv.classList.remove('open')};q('#phb').onclick=e=>{e.preventDefault();hv.classList.add('open');try{const p=v.play();if(p)p.catch(()=>{})}catch(err){}q('#hvx').focus()};
  q('#hvx').onclick=close;hv.onclick=e=>{if(e.target===hv)close()};addEventListener('keydown',e=>{if(e.key==='Escape'&&hv.classList.contains('open'))close()})}
-// smooth wheel (desktop)
-if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let target=scrollY,cur=scrollY,run=false;
- const step=()=>{cur+=(target-cur)*.09;if(Math.abs(target-cur)<.5){cur=target;run=false}scrollTo(0,cur);if(run)requestAnimationFrame(step)};
- addEventListener('wheel',e=>{if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||q('#hv').classList.contains('open'))return;e.preventDefault();if(!run){target=cur=scrollY}
- const max=document.documentElement.scrollHeight-innerHeight;target=Math.max(0,Math.min(max,target+e.deltaY));if(!run){run=true;requestAnimationFrame(step)}},{passive:false});
- qa('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{run=false}))}
-
 // fotografia
 const FOTOS={ev:[...[1,2,3,4,5,6,7,8].map(i=>['img/foto/ev-skin-'+i+'.jpg','Relax Home Spa · Skincare Party']),...['dsc04233','dsc04266','dsc05280','dsc06610','dsc04318','dsc05214'].map(n=>['img/foto/ev-'+n+'.jpg','ARUS'])],
  co:['img_2452','img_3518','img_5066','img_4930','img_5914','img_1196','img_3355','img_6919','img_5438','img_5012','img_6338','img_4181'].map(n=>['img/foto/co-'+n+'.jpg',''])};
